@@ -1,0 +1,83 @@
+# TAYGAN MMORPG — Project Context
+
+**Project status:** concept and pre-production planning.  
+**Project name:** TAYGAN.  
+**Target platforms:** one shared game for mobile and PC.  
+**Project owner / intended in-game administrator name:** TAYGAN.
+
+## 1. Core vision
+Create a large medieval-fantasy anime-inspired action MMORPG with a third-person camera, real-time combat, multiple playable races, class specializations, exploration, dungeons/raids, crafting, trade, settlements, secrets, and a persistent shared world.
+
+The intended experience combines:
+- accessible action combat;
+- meaningful character development through talent choices;
+- exploration and hidden discoveries;
+- a living economy with player professions;
+- cooperative group content;
+- a world with layered history, rumors, and mysteries.
+
+## 2. Confirmed concept decisions
+- A single game concept is intended to support both mobile and PC, rather than separate unrelated games.
+- Visual direction: medieval fantasy with anime influence.
+- Camera: third-person.
+- Combat: real-time action.
+- Playable peoples discussed: humans, elves, dwarves, orcs, and potentially additional races.
+- Roles discussed: mages, swordsmen, tanks, archers, and other archetypes.
+- Enemies include goblins, demons, and bosses.
+- Group size discussed: approximately 10–15 players depending on activity, location, and difficulty. This is a design target, not a tested technical limit.
+- The world should contain a central city, many settlements, and the possibility of player-developed or player-owned cities. Around five such cities were initially discussed, but the final count is not fixed.
+- A region called the Union of Tribes is reached through a gate/teleport with a fee.
+- Crafting and economy include professions such as blacksmithing and merchant/trading.
+- Some mechanisms and secrets are activated through player actions rather than obvious instructions.
+- Character talent choices influence class evolution. Example: a swordsman who emphasizes defense may evolve toward a heavy knight.
+- Cosmetic customization should include race-specific options, such as elf eyes and ears.
+- Talent reset was originally intended to require administrator permission; this rule needs review for fairness and player experience before implementation.
+- Hidden quests may exist in starting villages.
+- A secret faction called **Order of the Black Veil** exists only in selected cities, has a base, and may invite some players.
+- Lore includes a mysterious ancient Creator who is said to appear very rarely (rumored once to three times). Different races preserve distorted accounts of the past; one account says the Creator helped the first king and then disappeared.
+- The intended administrator identity in the game is TAYGAN, with broad administrative permissions. Exact admin tools, safeguards, and audit rules remain to be designed.
+
+## 3. Development constraints and working preferences
+- The project owner is a beginner programmer and prefers clear, complete, step-by-step deliverables.
+- Prefer free or free-tier tools where practical; clearly state quotas, limitations, and costs.
+- The owner's laptop is low-spec: Acer Aspire 325-45 (as described by the owner), Intel Celeron N4500, 8 GB RAM, Windows 11. Avoid assuming that heavy local builds, large local models, or high-end editor workflows will run smoothly.
+- The owner often works with AI on an Android phone and transfers code/files to a laptop manually.
+- Prioritize small, testable milestones and cloud/remote workflows when appropriate.
+- Do not promise that a full MMORPG can be produced quickly or without substantial engineering, hosting, testing, and ongoing costs.
+
+## 4. Not yet decided — do not invent answers
+The following require research, prototypes, and owner approval:
+- game engine and rendering pipeline;
+- networking model, server authority, hosting provider, and operational cost;
+- exact target devices and minimum specifications;
+- combat feel, movement, targeting, cooldowns, and input scheme;
+- final list of races, classes, skills, and progression rates;
+- world map scale, regions, travel rules, and exact number of player cities;
+- PvE/PvP rules, death/defeat consequences, loot, and anti-griefing;
+- economy design, currency, trading restrictions, and anti-bot measures;
+- monetization (if any);
+- accessibility, localization, and moderation;
+- data privacy, account security, backups, anti-cheat, and admin audit logs.
+
+## 5. Design principles
+1. Build a small playable vertical slice before attempting a huge world.
+2. Mobile and PC must share a coherent design, while input/UI can adapt to each platform.
+3. Server authority should be considered for important multiplayer state, economy, and progression.
+4. Avoid pay-to-win design unless explicitly approved after careful evaluation.
+5. Secrets should reward exploration without making essential progression unfairly obscure.
+6. Admin power must be protected by authentication, logging, and safeguards.
+7. Performance and network requirements must be measured on representative low-end devices.
+8. Every major system should have a documented purpose, risks, and test plan.
+
+## 6. Current first milestone
+Research and recommend a feasible engine + networking architecture for a beginner-led, low-budget, cross-platform MMORPG prototype. Then define a minimal vertical slice:
+- one small test area;
+- one playable character;
+- third-person camera and basic movement;
+- one basic combat loop;
+- one enemy type;
+- simple health/UI;
+- local test first, then a small multiplayer proof of concept;
+- profiling on modest hardware.
+
+No engine or architecture is approved yet. Present options with trade-offs and wait for owner approval before locking the choice.
