@@ -53,7 +53,18 @@ Not yet specified: targeting, stamina/mana, cooldowns, hit detection, crowd cont
 - Exact map dimensions, travel times, transport network, and regional boundaries are undecided.
 
 ## 6. Professions and economy
-Professions discussed include blacksmithing and merchant/trading. Crafting, gathering, player trade, and settlement services should contribute to a living economy.
+Professions discussed include gathering, farming, blacksmithing, alchemy, healing services, and merchant/trading. Crafting, player trade, transport, and settlement services should contribute to one interconnected economy.
+
+Alchemy is intended to be a collaborative research and production profession:
+- players may work with other players or NPC specialists to research remedies for particular fictional treatable illnesses;
+- gatherers and merchants supply ingredients and containers;
+- alchemists refine formulas and produce remedies with different quality levels;
+- healers, residents, institutions, and governments create demand;
+- remedies can be sold or delivered through markets, shops, guild contracts, and direct trade.
+
+A major event such as a king's or queen's illness can connect the court, healers, alchemists, gatherers, merchants, transport routes, and public reputation. NPCs may also work toward a resolution without player participation.
+
+The detailed event catalogue, supply-chain rules, market behaviour, and health-event boundaries are documented in [LIVING_WORLD_AND_ECONOMY.md](LIVING_WORLD_AND_ECONOMY.md).
 
 Open questions include resource sources, item durability, market fees, currency sinks, trade security, bot prevention, and whether crafted gear can be best-in-slot.
 
@@ -79,3 +90,12 @@ Before implementation define:
 - separation between test and live environments.
 
 Never put admin credentials or private keys in this public repository.
+
+## 10. Living world and event-driven gameplay
+NPCs should have individual personalities, occupations, routines, relationships, memories, goals, and information sources. They can cooperate, disagree, trade, investigate, conceal information, and act independently of the player.
+
+Life events may involve households, work, education, public services, markets, guilds, politics, law, culture, travel, weather, regional security, and fictional treatable illnesses. Event outcomes should affect resources, prices, relationships, reputation, schedules, access, and future events.
+
+**Health-event exclusion:** do not add disability systems, permanent impairment, or comparable gameplay/story mechanics. Illnesses used in events must be fictional, non-graphic, and treatable in-world.
+
+See [LIVING_WORLD_AND_ECONOMY.md](LIVING_WORLD_AND_ECONOMY.md) for the full catalogue and implementation criteria.
