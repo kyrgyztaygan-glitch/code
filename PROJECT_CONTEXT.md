@@ -145,3 +145,24 @@ No engine or architecture is approved in this document yet. Present options with
 - **Deferred scope:** detailed race/culture design for orcs and other peoples is deliberately postponed until the core design and technical foundation are more complete.
 
 See `DESIGN/PROGRESSION_ECONOMY_AND_LEGENDARY_REWARDS.md`, `DESIGN/EXPLORATION_LEGACY_MASKS.md`, and `DESIGN/APPEARANCE_AND_EQUIPMENT_SKINS.md`.
+
+
+## 9. Persistent server and world geography foundations (approved direction, 2026-12-24)
+
+- TAYGAN is intended as one persistent shared world for PC and mobile, targeting 24/7 operation even when individual players or all players are offline.
+- The world must not depend on the owner's personal computer being online.
+- Active simulation is detailed near players and during immediate encounters. Background simulation advances meaningful state through scheduled events, elapsed-time calculations, and causal rules rather than simulating every entity every frame.
+- Background systems include NPC work and social events, households, production/consumption, trade, travel, migration, organisations, regional events, and dungeon state.
+- On player return, the server calculates elapsed-time consequences from persisted timestamps, rates, resource constraints, and intervening events. Important changes retain causal history and provenance; processing must be idempotent.
+- The conceptual world is one shared world, but implementation may use multiple region/area processes, dungeon instances, and shared persistence services. Region boundaries must not create disconnected lore worlds or duplicate character state.
+- Server authority is required for valuable multiplayer state, including accounts, progression, inventory, currency, combat outcomes, and purchases.
+- Google Cloud Compute Engine is a candidate for persistent virtual machines; Kubernetes and Agones are candidates for later orchestration. No cloud provider or production topology is locked yet. Start with a small test deployment, budget controls, and measured load tests; cloud operation has ongoing costs.
+- Provider portability, monitoring, backups, restoration tests, access control, secrets management, audit logs, and recovery are architectural requirements.
+- World geography should have distinct connected regions shaped by terrain, climate, ecology, history, culture, resources, architecture, and trade. Proposed macro-regions include central lands, ancient forests, mountain territories, steppes/river valleys, borderlands, and demon territories; exact map, borders, scale, and assignments remain undecided.
+- Dungeons are persistent locations with an origin, history, ecology, inhabitants, resources, and state. Possible origins include natural caverns, abandoned settlements/temples/fortresses, ancient magical structures, demonic influence, occultist activity, mana deposits, and past magical disasters.
+- Dungeon danger is not determined by proximity to demon lands alone. Track source intensity, mana saturation, containment integrity, corruption/influence, ecological pressure, and regional exposure as distinct variables.
+- Mana-stone saturation or failed containment can gradually destabilise a dungeon. Possible outcomes include changed magical conditions, creature activity/migration, newly accessible areas, warning signs, regional effects, and a breach that allows threats to escape.
+- Dungeon state bands are conceptual: dormant/low activity, active, unstable, critical, breach. Not every dungeon must reach every band.
+- Breaches are persistent world events. NPCs, guilds, governments, and organisations may respond according to their knowledge, capabilities, resources, distance, and motives. Players are not the only possible responders or resolution path.
+- Exact world map, dungeon taxonomy, mana equations, thresholds, creature ecology, breach frequency, and cloud provider remain open pending prototype and owner review.
+- See `DESIGN/SERVER_INFRASTRUCTURE_AND_PERSISTENT_WORLD.md` and `DESIGN/WORLD_GEOGRAPHY_AND_DUNGEON_INSTABILITY.md`.
