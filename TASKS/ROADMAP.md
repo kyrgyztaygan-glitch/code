@@ -41,24 +41,34 @@ The roadmap is a planning proposal, not a promise of delivery dates. Complete an
 - [ ] Security and abuse review.
 - [ ] Load test before increasing group sizes.
 
-## Stage 5 — World systems
+## Stage 5 — World systems and autonomous NPCs
 - [ ] Central city and first settlement.
 - [ ] First explorable region.
 - [ ] Gate/teleport prototype for the Union of Tribes.
-- [ ] Basic NPCs, enemies, and quests.
+- [ ] Basic NPCs with schedules, occupations, relationships, memories, and information sources.
+- [ ] Event lifecycle: trigger, awareness, NPC response, player opportunity, resolution, consequences, and memory.
+- [ ] Prototype a household, community, or local trade event that can resolve without player involvement.
 - [ ] Prototype a hidden interaction.
+- [ ] Validate that NPCs do not know information without a plausible source.
 
-## Stage 6 — Economy and social systems
+## Stage 6 — Interconnected economy and professions
 - [ ] First gathering/crafting profession.
 - [ ] Blacksmithing prototype.
-- [ ] Merchant/trading prototype.
+- [ ] Merchant/trading prototype with finite stock and local supply/demand.
+- [ ] Alchemy ingredient-gathering and remedy-production chain.
+- [ ] Collaborative research between players and/or NPC specialists.
+- [ ] Remedy quality, recipe discovery, contracts, and market delivery.
+- [ ] Prototype a fictional treatable illness event affecting residents or a ruler.
 - [ ] Party and group activities.
-- [ ] Economy balancing and anti-exploit review.
+- [ ] Economy balancing, anti-inflation, and anti-exploit review.
 
-## Stage 7 — Lore and advanced content
+## Stage 7 — Regional and advanced world content
+- [ ] Add seasonal and weather effects on gathering, travel, and markets.
+- [ ] Add caravans, trade routes, and supply disruptions.
 - [ ] Develop race histories and conflicting accounts.
 - [ ] Design the Order of the Black Veil.
 - [ ] Add selected hidden quests and mechanisms.
+- [ ] Add political, legal, cultural, and regional event chains.
 - [ ] Design boss encounters and larger group content.
 - [ ] Expand regions only after performance and server costs are understood.
 
