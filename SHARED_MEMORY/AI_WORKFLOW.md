@@ -5,7 +5,7 @@ This repository is the common project context for ChatGPT, Claude, and other ass
 
 ## Mandatory workflow for every assistant
 1. Read README.md and PROJECT_CONTEXT.md first.
-2. Read the relevant DESIGN, LORE, TASKS, and SHARED_MEMORY documents before working.
+2. Read the relevant DESIGN, LORE, TASKS, and SHARED_MEMORY documents before working. For NPC behaviour, read `DESIGN/NPC_PSYCHOLOGY_AND_HUMAN_BEHAVIOR.md` and inspect the related files in `scripts/npc/`.
 3. State which files were actually accessible and read.
 4. Separate confirmed decisions, assumptions, recommendations, and open questions.
 5. Do not invent repository contents, test results, successful builds, or completed actions.
@@ -21,6 +21,7 @@ This repository is the common project context for ChatGPT, Claude, and other ass
 - LORE/ stores narrative/worldbuilding.
 - TASKS/ stores roadmap and actionable work.
 - SHARED_MEMORY/ stores collaboration rules and durable project decisions.
+- scripts/ stores implementation code; code does not override approved design documents.
 - If documents conflict, do not guess. Identify the conflict and ask the project owner.
 
 ## Suggested change process
