@@ -53,16 +53,20 @@ Dark storylines, crime, corruption, prejudice, political conflict, loss, and bet
 - Provide purchase history, receipts, support contact, and applicable cancellation/refund information.
 
 ### 3.2 Restricted catalogue for the special NPC merchant
-The special merchant's real-money catalogue is deliberately small and fixed in scope. The baseline catalogue may contain only:
+The special merchant's real-money catalogue is deliberately small and fixed in scope. The baseline catalogue may contain:
 - purely cosmetic character outfits and appearance variations;
 - purely cosmetic weapon/armour skins that do not change statistics, hitboxes, attack effects, visibility advantages, or gameplay performance;
 - cosmetic emotes, poses, and non-competitive social animations;
 - cosmetic mounts or companion appearances only where they provide no speed, carrying, combat, gathering, access, or other gameplay advantage;
-- cosmetic profile decorations, titles, banners, and visual effects that do not imply a gameplay rank or grant privileges.
+- cosmetic profile decorations, titles, banners, and visual effects that do not imply a gameplay rank or grant privileges;
+- a limited selection of ordinary, non-rare crafting and production materials that do not grant direct combat advantages or bypass meaningful progression.
+
+Paid materials are an optional convenience only. Every important material must remain obtainable through ordinary gameplay, gathering, crafting, trade, exploration, or other non-paid routes. Do not sell unique, legendary, progression-gating, exceptionally scarce, or combat-power materials; do not sell finished weapons, armour, tools, consumables, healing items, or bundles that directly increase combat power. The material catalogue must not undermine the value of professions, exploration, player trade, or the in-game economy.
 
 The catalogue must not sell:
 - levels, experience, talent points, skill unlocks, stat increases, or progression skips;
-- weapons, armour, tools, crafting materials, consumables, healing items, or combat advantages;
+- rare, unique, legendary, progression-gating, or direct combat-advantage materials;
+- weapons, armour, tools, consumables, healing items, or combat advantages;
 - premium currency bundles intended to purchase gameplay power;
 - loot boxes, paid random draws, mystery packs, or other paid chance-based rewards;
 - extra attempts, paid resurrection, paid access to exclusive power progression, or competitive advantages;
@@ -73,9 +77,18 @@ Purchased cosmetics should be account-bound by default and not transferable, tra
 All cosmetic items must be obtainable without misleading claims. The game may offer separate earned-in-game cosmetics through play, crafting, achievements, and events. Paid cosmetics must not be required to complete quests, enter areas, join organisations, or participate in meaningful content.
 
 ### 3.3 In-world merchant presentation
+A small number of special NPC merchants may act as fictional storefronts. Their locations are discovered through the world rather than placed in every settlement. Their catalogues may contain only the eligible cosmetics and limited ordinary materials defined in section 3.2.
+
+Merchant relationship and loyalty may affect ordinary commercial terms:
+- A merchant can gradually develop trust in a player through reliable conduct, fulfilled agreements, fair dealing, assistance, and a meaningful interaction history.
+- High trust may unlock a modest personal discount on eligible ordinary materials or cosmetic goods.
+- Spending money alone must not automatically create trust or friendship. Purchase volume may be a minor commercial signal at most, never the sole or decisive trust input.
+- Trust-based discounts must not create arbitrage, infinite currency loops, market manipulation, or a route to bypass material scarcity and progression.
+- Discounts and eligibility rules should be transparent enough to avoid deceptive pricing.
+
 A special NPC merchant may act as the fictional storefront:
 1. The player chooses an optional shop dialogue category.
-2. The merchant presents only the restricted cosmetic products defined in section 3.2.
+2. The merchant presents only the restricted eligible products defined in section 3.2.
 3. Before payment, the interface clearly identifies that this is a real-money purchase and displays the actual price, currency, item description, and platform/payment provider.
 4. The transaction is completed using the payment method required or permitted by the distribution platform and the user's region.
 5. The server validates the transaction receipt before granting the cosmetic item.
@@ -177,11 +190,12 @@ Use a region/platform compliance matrix. If a requirement is uncertain, obtain q
 - The game remains enjoyable without purchases; no essential progression is paywalled.
 - Platform-specific payment integrations are tested separately on each supported storefront.
 - Data collection and retention match published privacy disclosures.
-- The special merchant sells only the non-transferable cosmetic categories in section 3.2; automated tests reject any product flagged as progression, power, consumable, currency, or randomised reward.
+- Special merchants sell only eligible cosmetics and limited ordinary materials under section 3.2; automated tests reject rare/progression-gating/combat-advantage materials, power items, consumables, paid currency, and randomised rewards.
+- Merchant discounts derive from a bounded trust model and cannot be obtained solely by spending money; economy tests check for arbitrage and currency-generation exploits.
 
 ## 9. Decision status
 
-**Approved design baseline:** positive emotional range; context-driven NPC reactions; age-appropriate romance; optional in-world merchant presentation with a restricted cosmetic-only catalogue; transparent real-money purchase confirmation; platform-compliant billing; fair monetisation; privacy and security safeguards; player reporting, evidence-based moderation, proportionate sanctions, and appeals.
+**Approved design baseline:** positive emotional range; context-driven NPC reactions; age-appropriate romance; optional in-world special merchants with a restricted cosmetic and ordinary-material catalogue; transparent real-money purchase confirmation; platform-compliant billing; fair monetisation; privacy and security safeguards; player reporting, evidence-based moderation, proportionate sanctions, and appeals.
 
 **Implementation status:** design specification only until the relevant systems are implemented, tested, and verified in the game repository/build.
 
