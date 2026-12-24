@@ -68,18 +68,31 @@ The detailed event catalogue, supply-chain rules, market behaviour, and health-e
 
 Open questions include resource sources, item durability, market fees, currency sinks, trade security, bot prevention, and whether crafted gear can be best-in-slot.
 
-## 7. Secrets and faction systems
+## 7. Secrets, hidden discoveries, and faction systems
 - Hidden mechanisms may activate through player actions.
 - Starting villages may contain hidden quests.
-- The **Order of the Black Veil** is a secret faction present only in selected cities. It has a base and may invite certain players.
-- Invitation criteria, faction progression, rewards, and consequences are not yet designed.
+- The world may contain concealed places such as forgotten sanctuaries, sealed chambers, lost archives, abandoned settlements, and secret trial sites. This expands the existing hidden-quest and action-triggered-mechanism concept.
+- Discoveries may reveal additional talent branches, special abilities, conditions for legendary-class opportunities, lost history, rare knowledge, or optional challenges.
+- A secret faction called the **Order of the Black Veil** exists only in selected cities, has a base, and may invite some players.
+- The owner has also referred to a shadow organisation called **Black Raven / Чёрный Ворон**. Its relationship to the Order of the Black Veil is intentionally unresolved pending a separate decision.
+- If a player publicly shares a significant discovery, rumours may spread through plausible NPC/player networks. If the information reaches Black Raven, the organisation may attempt recruitment or begin a persistent pursuit storyline.
+- A pursuit arc may escalate in stages. If the player disclosed the discovery to a party, the other informed members may also become witnesses and draw the organisation's attention. The group can make choices that change the arc.
+- NPCs react according to their information sources, personality, goals, loyalties, and relationships. Rumours are incomplete information, not proof.
 
-Secrets should be discoverable and meaningful without blocking essential content behind arbitrary guesswork.
+Secrets should be discoverable and meaningful without blocking essential content behind arbitrary guesswork. The detailed information flow, guild permissions, risk agreements, and shadow-faction story rules are documented in [SOCIAL_INTELLIGENCE_GUILD_ACCESS_AND_SHADOW_FACTIONS.md](SOCIAL_INTELLIGENCE_GUILD_ACCESS_AND_SHADOW_FACTIONS.md).
 
-## 8. Character appearance
+## 8. Guilds, rumours, and ranked assignment access
+- Rumours may prompt a guild manager to review a player's or party's record, but the manager should verify relevant information before making an important decision.
+- Guilds may regulate repeated low-tier paid contracts where a party has outgrown them and violates communicated guild rules. A warning precedes proportionate penalties. Simply entering an easy dungeon is not automatically a punishable offence.
+- Official assignment access depends on the assignment's rank and demonstrated capability, not rank label alone. An A-rank character/party ordinarily cannot receive an S-rank contract when their actual capability is insufficient.
+- A verified exceptional ability or hidden legendary progression may justify a special review or narrowly scoped permit without automatically changing formal rank.
+- Guild registration may include acknowledgement of its charter, conduct rules, contract/reward terms, and general risks. A separate agreement may be required for an exceptional high-risk assignment. General registration is not blanket consent to every future hazard.
+- NPC personality can affect discretion and interpretation, but decisions should remain explainable through evidence, rules, and the NPC's motivations.
+
+## 9. Character appearance
 Support cosmetic customization, including race-specific features such as elf eyes and ears. Full customization scope and technical implementation are undecided.
 
-## 9. Administrator role
+## 10. Administrator role
 The project owner intends to use the in-game identity TAYGAN and have broad administrator permissions.
 
 Before implementation define:
@@ -87,15 +100,15 @@ Before implementation define:
 - role-based permissions;
 - audit logs for administrative actions;
 - protections against accidental world/economy changes;
-- separation between test and live environments.
+- separation of test and live environments.
 
 Never put admin credentials or private keys in this public repository.
 
-## 10. Living world and event-driven gameplay
+## 11. Living world and event-driven gameplay
 NPCs should have individual personalities, occupations, routines, relationships, memories, goals, and information sources. They can cooperate, disagree, trade, investigate, conceal information, and act independently of the player.
 
 Life events may involve households, work, education, public services, markets, guilds, politics, law, culture, travel, weather, regional security, and fictional treatable illnesses. Event outcomes should affect resources, prices, relationships, reputation, schedules, access, and future events.
 
-**Health-event exclusion:** do not add disability systems, permanent impairment, or comparable gameplay/story mechanics. Illnesses used in events must be fictional, non-graphic, and treatable in-world.
+**Health-event exclusion:** do not add disability systems, permanent impairment, or comparable health-related gameplay/story mechanics. Illnesses used in events must be fictional, non-graphic, and treatable in-world.
 
 See [LIVING_WORLD_AND_ECONOMY.md](LIVING_WORLD_AND_ECONOMY.md) for the full catalogue and implementation criteria.
