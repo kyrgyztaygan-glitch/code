@@ -5,9 +5,10 @@ This public repository is the shared source of truth for the TAYGAN MMORPG proje
 ## Start here
 1. Read [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md) for the approved concept and constraints.
 2. Read [DESIGN/GAME_DESIGN.md](DESIGN/GAME_DESIGN.md) for gameplay pillars and systems.
-3. Read [LORE/WORLD_LORE.md](LORE/WORLD_LORE.md) for worldbuilding.
-4. Read [SHARED_MEMORY/AI_WORKFLOW.md](SHARED_MEMORY/AI_WORKFLOW.md) before contributing.
-5. Check [TASKS/ROADMAP.md](TASKS/ROADMAP.md) for current development stages.
+3. Read [DESIGN/LIVING_WORLD_AND_ECONOMY.md](DESIGN/LIVING_WORLD_AND_ECONOMY.md) for autonomous NPCs, life events, alchemy, and the interconnected economy.
+4. Read [LORE/WORLD_LORE.md](LORE/WORLD_LORE.md) for worldbuilding.
+5. Read [SHARED_MEMORY/AI_WORKFLOW.md](SHARED_MEMORY/AI_WORKFLOW.md) before contributing.
+6. Check [TASKS/ROADMAP.md](TASKS/ROADMAP.md) for current development stages.
 
 ## For AI assistants
 - Treat this repository as the canonical shared project context.
