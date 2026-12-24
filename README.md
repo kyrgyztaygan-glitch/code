@@ -6,24 +6,25 @@ This is the **canonical public repository** and shared source of truth for TAYGA
 
 1. [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md) — project vision, approved decisions, constraints and open questions.
 2. [DESIGN/GAME_DESIGN.md](DESIGN/GAME_DESIGN.md) — gameplay pillars and core design.
-3. [DESIGN/SYSTEMS_AND_PROGRESSION.md](DESIGN/SYSTEMS_AND_PROGRESSION.md) — detailed gameplay systems.
-4. [DESIGN/WORLD_LIFE_CYCLE.md](DESIGN/WORLD_LIFE_CYCLE.md) — autonomous world and regional event loop.
+3. [docs/gdd/systems.md](docs/gdd/systems.md) — detailed gameplay systems and progression.
+4. [docs/gdd/world-life-cycle.md](docs/gdd/world-life-cycle.md) — autonomous world and regional event loop.
 5. [DESIGN/LIVING_WORLD_AND_NPC_AUTONOMY.md](DESIGN/LIVING_WORLD_AND_NPC_AUTONOMY.md) — NPC agency, hidden identities and organizations.
-6. [LORE/WORLD_LORE.md](LORE/WORLD_LORE.md) — worldbuilding and narrative constraints.
-7. [SHARED_MEMORY/AI_WORKFLOW.md](SHARED_MEMORY/AI_WORKFLOW.md) — collaboration rules.
-8. [SHARED_MEMORY/DECISION_REGISTER.md](SHARED_MEMORY/DECISION_REGISTER.md) — durable decision statuses.
-9. [TASKS/ROADMAP.md](TASKS/ROADMAP.md) — development stages.
+6. [DESIGN/INVESTIGATION_SYSTEM.md](DESIGN/INVESTIGATION_SYSTEM.md) — proposed investigation workflow.
+7. [LORE/WORLD_LORE.md](LORE/WORLD_LORE.md) — worldbuilding and narrative constraints.
+8. [SHARED_MEMORY/AI_WORKFLOW.md](SHARED_MEMORY/AI_WORKFLOW.md) — collaboration rules.
+9. [SHARED_MEMORY/DECISION_REGISTER.md](SHARED_MEMORY/DECISION_REGISTER.md) — durable decision statuses.
+10. [TASKS/ROADMAP.md](TASKS/ROADMAP.md) — development stages.
 
 ## Technical and implementation docs
 
-- \`docs/tech/architecture.md\` — Godot, networking, data integrity and rendering architecture.
-- \`docs/tech/system-requirements.md\` — preliminary target devices and performance goals.
-- \`docs/tech/world-simulation-architecture.md\` — region simulation scaffold.
-- \`docs/tech/mentor-training.md\` — mentor access prototype.
-- \`docs/evidence-validation.md\` — evidence provenance and validation prototype.
-- \`docs/rumor-knowledge-propagation.md\` — NPC information propagation.
-- \`docs/testing/verification-status.md\` — actual test status and commands.
-- \`src/\`, \`data/\`, \`tests/\` — prototype code, configuration and test scripts.
+- docs/tech/architecture.md — Godot, networking, data integrity and rendering architecture.
+- docs/tech/system-requirements.md — preliminary target devices and performance goals.
+- docs/tech/world-simulation-architecture.md — region simulation scaffold.
+- docs/tech/mentor-training.md — mentor access prototype.
+- docs/evidence-validation.md — evidence provenance and validation prototype.
+- docs/rumor-knowledge-propagation.md — NPC information propagation.
+- docs/testing/verification-status.md — actual test status and commands.
+- src/, data/, tests/ — prototype code, configuration and test scripts.
 
 ## Current prototype scope
 
