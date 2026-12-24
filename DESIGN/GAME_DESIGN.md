@@ -1,81 +1,59 @@
 # Gameplay Design — TAYGAN
 
-This document records the current concept. Items marked **proposal** are not final decisions.
+This document records the high-level concept. Detailed mechanics and implementation status are maintained in the linked specifications. Items marked Candidate are not final decisions.
 
 ## 1. Genre and presentation
 - Genre: medieval-fantasy action MMORPG.
 - Visual direction: anime-inspired fantasy.
 - Camera: third-person.
-- Combat: real-time action.
-- Platforms: mobile and PC in one shared game ecosystem.
+- Combat: real-time Action Combat, Non-Target.
+- Platforms: one shared game ecosystem for mobile and PC.
 
-## 2. Playable races
-Confirmed as concepts under consideration:
-- Humans
-- Elves
-- Dwarves
-- Orcs
-- Additional peoples may be designed later.
+## 2. Playable races and starting regions
+Humans, elves, dwarves, orcs and potentially additional peoples are in the concept. **Approved:** each playable race has its own starting settlement or starting region. Exact race list, number and geography of settlements, population distribution and travel rules remain open.
 
-Race differences, racial abilities, starting regions, and balance are not yet specified. Avoid making a race strictly superior.
+**Approved:** cultural origin may provide traditions, context, mentor opportunities or early advantages, but does not permanently lock a player out of skills from other cultures.
 
-## 3. Roles and class evolution
-Roles discussed:
-- Swordsman / melee fighter
-- Heavy knight / defensive specialization
-- Mage
-- Tank
-- Archer
-- Other archetypes to be designed
+## 3. Roles and progression
+**Approved:** broad classless talent progression. Players develop hybrid roles through talent and skill combinations rather than selecting a rigid class at character creation.
 
-Progression should be influenced by talent-tree choices. Example: a swordsman who invests heavily in defensive talents may unlock a heavy-knight evolution. This is an example of the intended system, not a complete class tree.
+Examples include swordsman, heavy knight, mage, tank and archer. These are archetypes, not mandatory starting classes. The original idea of admin-only talent reset requires further review before implementation.
 
-Open design questions:
-- Are classes selected at character creation or discovered through play?
-- Can players combine weapon styles?
-- How many talent branches exist?
-- Are evolutions permanent, reversible, or resettable?
-- How will balance be maintained across PvE and PvP?
-
-The original concept restricts talent resets to administrator permission. Revisit this before implementation so ordinary players are not trapped by accidental choices.
+Detailed progression and attribute direction: docs/gdd/systems.md.
 
 ## 4. Combat and encounters
-- Combat should be real-time and action-oriented.
-- Enemies discussed include goblins, demons, and bosses.
-- Group content should support parties of roughly 10–15 players depending on activity and difficulty.
+Combat is real-time and action-oriented. Intended mechanics include dodge windows, shield blocking and timed parrying. Enemies discussed include goblins, demons and bosses. Group size around 10–15 players is a design target for suitable activities, not a tested server limit.
 
-Not yet specified: targeting, stamina/mana, cooldowns, hit detection, crowd control, boss phases, aggro, downed states, PvP, loot distribution, and accessibility options.
+Exact targeting feel, movement, resource costs, hit detection, boss phases, aggro, PvP, death consequences and loot distribution remain open.
 
 ## 5. World and travel
-- A central city and multiple settlements form the world structure.
-- Player-owned or player-developed cities are desired; about five were initially discussed, but the number is open.
-- The Union of Tribes is a distinct region accessed through a gate/teleport and a fee.
-- Exact map dimensions, travel times, transport network, and regional boundaries are undecided.
+A central city and multiple settlements form the world. Player-owned or player-developed cities are desired; about five were initially discussed, but the number is open. The Union of Tribes is a distinct region accessed through a paid gate/teleport. Exact map dimensions, travel times and regional boundaries are undecided.
 
 ## 6. Professions and economy
-Professions discussed include blacksmithing and merchant/trading. Crafting, gathering, player trade, and settlement services should contribute to a living economy.
+Professions discussed include blacksmithing and merchant/trading. Crafting, gathering, player trade and settlement services should contribute to a living economy. Resource sources, item durability, market fees, currency sinks, trade security and bot prevention remain open.
 
-Open questions include resource sources, item durability, market fees, currency sinks, trade security, bot prevention, and whether crafted gear can be best-in-slot.
+## 7. NPCs and living world
+**Approved direction:** NPCs have schedules, professions, social connections, family ties, memory and relationships. Information spreads through social connections; individual NPCs may retain different versions of events. Rumor is not evidence.
 
-## 7. Secrets and faction systems
-- Hidden mechanisms may activate through player actions.
-- Starting villages may contain hidden quests.
-- The **Order of the Black Veil** is a secret faction present only in selected cities. It has a base and may invite certain players.
-- Invitation criteria, faction progression, rewards, and consequences are not yet designed.
+Further NPC autonomy, hidden biographies, organizations, corruption, loyalties, counterplay and world events are documented in DESIGN/LIVING_WORLD_AND_NPC_AUTONOMY.md. Those additional mechanics remain Candidate unless explicitly marked Approved in the decision register.
 
-Secrets should be discoverable and meaningful without blocking essential content behind arbitrary guesswork.
+## 8. Secrets and factions
+The Order of the Black Veil is a secret faction present only in selected cities. It has a base and may invite certain players. Starting villages may contain hidden quests. Hidden mechanisms may activate through player actions.
 
-## 8. Character appearance
-Support cosmetic customization, including race-specific features such as elf eyes and ears. Full customization scope and technical implementation are undecided.
+Invitation criteria, faction progression, rewards, consequences and secret triggers require design. Preserve uncertainty around the ancient Creator until the owner approves definitive lore.
 
-## 9. Administrator role
-The project owner intends to use the in-game identity TAYGAN and have broad administrator permissions.
+## 9. Character appearance
+Support cosmetic customization, including race-specific features such as elf eyes and ears. Full scope and technical implementation are undecided.
 
-Before implementation define:
-- secure authentication and recovery;
-- role-based permissions;
-- audit logs for administrative actions;
-- protections against accidental world/economy changes;
-- separation between test and live environments.
+## 10. Administrator role
+The project owner intends to use the in-game identity TAYGAN and have broad administrator permissions. Before implementation define secure authentication, role-based permissions, audit logs, safeguards against accidental world/economy changes and separation between test/live environments.
 
 Never put admin credentials or private keys in this public repository.
+
+## 11. Related specifications
+- Detailed gameplay systems: docs/gdd/systems.md
+- Living-world life cycle: DESIGN/WORLD_LIFE_CYCLE.md and docs/gdd/world-life-cycle.md
+- NPC autonomy: DESIGN/LIVING_WORLD_AND_NPC_AUTONOMY.md
+- Investigation and evidence: DESIGN/INVESTIGATION_SYSTEM.md and docs/evidence-validation.md
+- World lore: LORE/WORLD_LORE.md
+- Technical architecture: docs/tech/architecture.md
