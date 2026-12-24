@@ -5,8 +5,8 @@ The roadmap is a planning proposal, not a promise of delivery dates. Complete an
 ## Stage 0 — Project foundation
 - [x] Record the core concept and constraints.
 - [x] Establish a public shared documentation repository.
-- [ ] Agree on contribution and approval workflow.
-- [ ] Create a decision log for approved technical choices.
+- [x] Agree on contribution and approval workflow.
+- [x] Create a decision log for approved technical choices.
 
 ## Stage 1 — Technical feasibility research
 - [ ] Compare suitable engines for mobile + PC.
@@ -56,6 +56,11 @@ The roadmap is a planning proposal, not a promise of delivery dates. Complete an
 - [ ] Represent guild charter acknowledgement and assignment-specific risk agreements.
 - [ ] Prototype warning, rule breach, and proportionate guild penalty flow.
 - [ ] Prototype personality-dependent but explainable NPC decisions.
+- [x] Approve the universal NPC individuality and psychology design foundation.
+- [x] Add initial Godot 4 scripts for NPC profiles, timestamped memory, relationship dimensions, and utility-based action selection.
+- [ ] Integrate NPC scripts into a runnable Godot project and validate with in-engine tests.
+- [ ] Add perception, schedule, family/household, social learning, and emotional appraisal modules.
+- [ ] Add debug tools showing NPC knowledge sources, goals, relationship state, and decision reasoning.
 
 ## Stage 6 — Interconnected economy and professions
 - [ ] First gathering/crafting profession.
@@ -90,4 +95,4 @@ The roadmap is a planning proposal, not a promise of delivery dates. Complete an
 - [ ] Closed testing, bug triage, and release plan.
 
 ## Immediate next task
-Produce a research report comparing realistic engine/network options and a small vertical-slice plan. Do not start a full MMORPG implementation before this feasibility work and owner approval.
+Integrate and test the NPC psychology foundation in a runnable Godot 4 project. Then add a small scenario with two contrasting NPCs, a delayed rumour, independent trust/respect values, and an event that interrupts a daily routine. Continue engine/network feasibility work before expanding to full MMORPG scope.
