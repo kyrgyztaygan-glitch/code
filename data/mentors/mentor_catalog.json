@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "status": "Candidate",
+  "mentors": [
+    {
+      "mentor_id": "mentor_guardian_01",
+      "display_name": "Наставник Стражи",
+      "home_culture_id": "culture_a",
+      "teaches_skill_id": "defensive_stance",
+      "region_id": "village_a_region",
+      "max_region_threat": 0.65,
+      "outsider_min_reputation": 25,
+      "outsider_required_quest": "helped_guard_patrol",
+      "cultural_learning_note": "Традиционная защитная стойка местной стражи."
+    },
+    {
+      "mentor_id": "mentor_spirit_01",
+      "display_name": "Наставник Духа",
+      "home_culture_id": "culture_b",
+      "teaches_skill_id": "spirit_focus",
+      "region_id": "village_b_region",
+      "max_region_threat": 0.65,
+      "outsider_min_reputation": 20,
+      "outsider_required_quest": "delivered_moonherb",
+      "cultural_learning_note": "Местная техника концентрации Духа."
+    }
+  ]
+}
