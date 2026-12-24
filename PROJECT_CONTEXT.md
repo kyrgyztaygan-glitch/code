@@ -91,6 +91,7 @@ These are early prototypes, not production services. Persistence, networking, se
 - Economy simulation, resource generation, prices, sinks, trading and bot resistance.
 - Investigation case workflow and verdict rules.
 - NPC personality, biography, secrets, faction loyalties, corruption and counterplay.
+- Dragon/Dragonite ecology, mutating cultist dungeons, Mana Stones, shadow markets, informants and item-rarity progression (see DESIGN/WORLD_EXPLORATION_AND_CREATURES.md; status varies by concept).
 - Organization-specific information networks, wanted status and bounty calculations.
 - Production hosting, operations, security, privacy, moderation, backups and costs.
 
