@@ -200,3 +200,55 @@ Use a region/platform compliance matrix. If a requirement is uncertain, obtain q
 **Implementation status:** design specification only until the relevant systems are implemented, tested, and verified in the game repository/build.
 
 **Legal status:** not a guarantee of legality or store approval. Current local and international requirements must be reviewed before release.
+
+
+## 10. Approved design clarifications — 2026-12-24
+
+### 10.1 Ordinary-material purchases and merchant trust
+The limited paid-material allowance in section 3.2 is restricted to ordinary, non-rare crafting/production materials. The following safeguards are mandatory:
+- Materials that grant direct combat advantage, unlock unique/legendary power, bypass meaningful exploration/profession progression, or are required to access exclusive progression are excluded.
+- All important materials remain obtainable through non-paid gameplay routes.
+- Paid material quantities and catalogue rotation must be balanced so that professions, gathering, exploration, and player trade retain meaningful value.
+- Merchant discounts may be earned through reliable conduct, fulfilled agreements, fair dealing, assistance, and a sustained relationship history.
+- Spending alone must never produce maximum trust, friendship, or privileged personal status. Purchase volume may be only a minor commercial signal.
+- Trust discounts must be bounded, disclosed, and tested against arbitrage, resale, market manipulation, and currency-generation exploits.
+
+### 10.2 Earned legendary rewards and progression fairness
+- Legendary classes/specialisations, equipment, masks, knowledge, and titles are earned through gameplay, exploration, skill, discovery, and meaningful actions; they are not sold for real money.
+- Wealth may provide convenience, access to ordinary services, and faster preparation, but must not be the only route to high character potential or exclusive legendary achievements.
+- Players with limited wealth can discover alternative progression routes through hidden conditions, ancient knowledge, challenging trials, NPC mentorship, and world exploration.
+- These routes are not guaranteed to be faster or stronger in every case; they provide meaningful alternatives rather than artificial equality.
+- No route should require repetitive low-value grinding designed solely to compensate for another player's spending.
+- Legendary rewards should emphasise distinctive capabilities and playstyles, not automatically dominate all other equipment.
+- Prevent inflation and market concentration through bounded item supply, appropriate binding/trade rules, durability or upkeep only where justified, and server-side economy monitoring. Do not impose arbitrary restrictions without gameplay rationale.
+
+### 10.3 Cosmetic appearance, weapon/armour skins, and NPC presentation
+A unified appearance system is planned for player characters and NPCs:
+- cosmetic skins may be authored for supported weapon and equipment families, with compatibility declared per base item;
+- previews should support a readable 3D inspection, rotation/zoom, and first-/third-person presentation where the relevant camera and animation assets exist;
+- applied appearance is visible to the owner and other players, subject to platform performance and accessibility settings;
+- cosmetic variants must not alter damage, attack speed, reach, hitboxes, collision, visibility advantage, movement, defensive values, or other gameplay performance;
+- NPC appearance variants should communicate occupation, region, organisation, status, personal history, resources, and taste, without making wealth or race a deterministic measure of combat capability;
+- the interface may expose inventory, equipment, appearance/customisation, and shop as distinct tabs or panels. The exact key binding (including the proposed E key) remains configurable and must be remappable for PC and mobile.
+
+### 10.4 Earned masks and hidden-world discoveries
+A small collection of exceptional masks may be earned only through non-paid discoveries and multi-stage investigation. A discovery chain may distribute incomplete clues across archives, family records, inscriptions, rumours, ruins, and NPC accounts. Players must preserve and compare evidence, infer an approximate location, understand an unusual entrance condition, and complete a thematically appropriate trial.
+- Clues must have provenance and coherent links; false or distorted accounts should be distinguishable through corroboration, not arbitrary guessing.
+- The journal may preserve discovered sources and player notes; it should not automatically reveal the complete solution or exact coordinates.
+- The unusual entrance is a separate puzzle/condition, not merely a hidden marker.
+- Some discoveries may support cooperation, but solo participation should remain possible where practical unless a particular group challenge is explicitly designed.
+- Masks may grant distinctive non-combat or tightly bounded utility effects, but no direct combat superiority. They are not purchasable.
+- NPCs and organisations learn about a discovery only through plausible witnesses, records, rumours, or direct observation.
+
+### 10.5 Social prejudice, merit, and change
+Fictional societies and NPCs may hold prejudices based on race, origin, class, wealth, reputation, or social position. These are narrative attitudes, not hard-coded limits on a player's ultimate potential.
+- Initial treatment may vary: suspicion, extra scrutiny, exclusion from some social opportunities, or unequal expectations, where supported by the setting and communicated fairly.
+- The player can challenge prejudice through demonstrated skill, learning, service, discoveries, reliability, and sustained actions.
+- NPC responses remain individual: some revise their views, some remain biased, some become jealous, curious, opportunistic, or supportive.
+- Reputational change spreads through credible social networks with delay and distortion; it is not a global instant reputation switch.
+- Individual achievements may influence organisations and, over longer periods, local institutions or social norms. Structural change requires accumulated events and participation, not one automatic quest completion.
+- No playable race or background is assigned an inherently lower maximum capability by the progression system. Race/culture may provide distinctive starting context and learning opportunities, not a permanent ceiling.
+- The design must avoid presenting real-world protected groups as inherently inferior or endorsing real-world hatred.
+
+### 10.6 Scope and implementation status
+These are approved design clarifications, not implemented features. They must be converted into scoped prototypes and tested before being described as available gameplay. The exact playable race roster, detailed orc and other race cultures, and their regional histories remain deferred for a later design phase.
