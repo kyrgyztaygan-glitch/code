@@ -1,0 +1,167 @@
+# TAYGAN MMORPG — Legal, Player Safety, Emotional Experience & Monetization Standard
+
+**Status:** Approved design baseline; implementation pending.  
+**Scope:** PC and mobile releases, online services, player accounts, NPC systems, community features, monetization, and international distribution.  
+**Important:** This is a product-design standard, not a legal opinion or guarantee of platform approval. Requirements must be rechecked against current laws, storefront rules, payment-provider terms, and professional legal advice before each regional launch.
+
+## 1. Product goals
+
+TAYGAN should be a predominantly positive, welcoming MMORPG built around:
+- adventure, exploration, discovery, humour, festivals, and shared activities;
+- friendship, cooperation, trust, pride, gratitude, affection, and age-appropriate romance;
+- a believable world with fear, sadness, jealousy, disappointment, betrayal, grief, hope, empathy, and moral complexity;
+- meaningful player choice and consequences without making the overall experience relentlessly bleak.
+
+The game must not use emotional systems to manipulate players into spending money, staying online, or accepting unwanted interactions.
+
+## 2. Emotional experience and personal history
+
+### 2.1 Player experience
+The player's emotional experience emerges from authored events, their choices, relationships, discoveries, and interpretation of events. The game may remember significant milestones and present them through journals, dialogue, letters, world reactions, and relationship changes.
+
+Do not claim to diagnose the player or infer real-world mental-health conditions. Track fictional character state and in-game choices only.
+
+### 2.2 NPC emotional state
+NPC reactions depend on:
+- personality, values, current needs, goals, mood, stress, and circumstances;
+- direct experience, witnessed events, testimony, documents, rumours, and the reliability of each source;
+- relationship dimensions such as trust, respect, affection, gratitude, fear, suspicion, resentment, and familiarity;
+- the NPC's own history, family, organisation, culture, and interests.
+
+Different NPCs may react differently to the same account. A character may empathise, doubt the account, investigate, remain neutral, or exploit the information according to their motives and available evidence. No NPC receives omniscient knowledge.
+
+### 2.3 Consequences and player agency
+- Important interactions may create persistent memories and relationship changes.
+- Emotional reactions should be contextual, varied, and reversible where plausible.
+- A single trivial action should not instantly create deep trust, love, hatred, or permanent loyalty.
+- Players should have meaningful ways to clarify misunderstandings, apologise, rebuild trust, or accept that reconciliation may not happen.
+- Avoid coercive romance, forced intimacy, or mechanics that punish players for declining a relationship.
+- Romance is age-appropriate and non-explicit. No sexualised depiction of minors or sexual content involving underage characters.
+
+### 2.4 Positive-world balance
+Dark storylines, crime, corruption, prejudice, political conflict, loss, and betrayal may exist as fictional narrative subjects, but should be balanced with friendship, humour, celebrations, peaceful activities, recovery, community support, and player-driven fun. Avoid graphic presentation and avoid glorifying real-world hatred.
+
+## 3. Monetisation principles
+
+### 3.1 Fairness
+- Core progression, essential gameplay, and meaningful participation must not require payment.
+- No paid randomised reward mechanics in the baseline design.
+- No real-money wagering or cash-prize mechanics.
+- No player-to-player cash-out or real-money exchange of game currency/items in the baseline design.
+- Avoid pay-to-win advantages; prioritise cosmetic and optional convenience items that do not undermine competitive fairness.
+- Display the exact item, total price, currency, and relevant conditions before confirmation. No deceptive urgency, misleading scarcity, or hidden recurring charges.
+- Provide purchase history, receipts, support contact, and applicable cancellation/refund information.
+
+### 3.2 In-world merchant presentation
+A special NPC merchant may act as the fictional storefront:
+1. The player chooses an optional shop dialogue category.
+2. The merchant presents clearly described products.
+3. Before payment, the interface clearly identifies that this is a real-money purchase and displays the actual price and platform/payment provider.
+4. The transaction is completed using the payment method required or permitted by the distribution platform and the user's region.
+5. The server validates the transaction receipt before granting the item.
+6. The grant is idempotent, logged, and recoverable after connection failure.
+
+The NPC is presentation and narrative framing only. It does not change the legal nature of a real-money digital purchase and must not disguise the payment or bypass storefront billing rules.
+
+### 3.3 Platform-aware payment architecture
+Use a provider abstraction so each platform can use its permitted payment flow:
+- Steam builds: integrate Steam's required in-game purchase flow and Steam Wallet where applicable.
+- Google Play builds: use Google Play Billing for digital goods/features unless a documented policy exception applies.
+- Apple builds: use Apple's In-App Purchase rules unless a documented regional entitlement or exception applies.
+- Other storefronts and direct PC distribution: assess their own current terms, payment-provider rules, consumer-protection duties, tax obligations, and regional law.
+
+For cross-platform entitlements, maintain a server-side purchase ledger and verify each platform's rules for cross-platform access. Never assume that a payment method permitted on one platform is permitted on another.
+
+### 3.4 Financial controls
+- Never store raw card details on TAYGAN servers.
+- Use established payment processors/storefront billing.
+- Protect purchase endpoints against replay, duplicate grants, forged receipts, and account takeover.
+- Separate paid currency from earned currency in records and interfaces.
+- Keep auditable transaction logs and a support process for missing purchases and refunds.
+- Do not target minors with manipulative purchase prompts. Apply age-appropriate purchase safeguards and parental/guardian requirements where applicable.
+
+## 4. Player reports, moderation, and sanctions
+
+### 4.1 Report flow
+Players may report another player and select a reason, such as harassment, threats, discriminatory abuse, spam, impersonation, cheating, fraud, or inappropriate user-generated content. They may provide a concise explanation and optional relevant evidence.
+
+A report is an allegation, not proof. A report alone must never automatically trigger a severe sanction.
+
+### 4.2 Review process
+- Preserve relevant chat/gameplay evidence for a limited, disclosed retention period.
+- Limit access to evidence to authorised moderators.
+- Evaluate context, timestamps, available logs, prior verified violations, and the possibility of misunderstanding or malicious reporting.
+- Distinguish intentional misconduct from accidental or ambiguous behaviour.
+- Provide an appeal route for meaningful sanctions.
+- Protect reporters from retaliation and do not disclose their identity unnecessarily.
+- Detect repeated malicious or coordinated false reporting; do not punish a player merely because their reports are unpopular.
+
+### 4.3 Proportionate sanctions
+Depending on severity, confidence, repetition, and risk, measures may include:
+1. no action / insufficient evidence;
+2. guidance or warning;
+3. content removal or name reset;
+4. temporary chat restriction or mute;
+5. temporary access suspension;
+6. permanent suspension for severe or repeated substantiated violations.
+
+Sanctions must be defined in published community rules. Apply comparable outcomes to comparable cases. Emergency temporary restrictions may be used to prevent immediate harm, with prompt review and an appeal path.
+
+### 4.4 Anti-abuse and transparency
+- Rate-limit reports and protect reporting endpoints from spam.
+- Record moderator actions, reasons, evidence references, and timestamps.
+- Separate moderation permissions from unrestricted economy/account administration where feasible.
+- Audit administrator actions affecting accounts, inventory, currency, sanctions, or progression.
+- Provide internal review of moderator decisions and a route for appeals.
+
+## 5. Privacy, security, and minors
+
+- Collect only data necessary to operate, secure, support, and improve the game.
+- Explain data collection, purposes, retention, sharing, and deletion in clear privacy documentation.
+- Apply appropriate access controls, encryption in transit and at rest, secure authentication, and incident-response procedures.
+- Do not expose real-world identity, location, contact details, or private account information to other players.
+- Provide block, mute, privacy, and communication controls.
+- Design age-appropriate defaults and protections for minors; assess age-rating and child-privacy requirements in every target market.
+- Do not profile players for sensitive traits or infer real-world psychological conditions from their play.
+
+## 6. Intellectual property and content review
+
+- Use original characters, setting, lore, names, music, art, animations, and interface assets, or obtain documented licences.
+- Maintain an asset provenance register with author, source, licence, permitted uses, attribution, and proof of permission.
+- Do not copy protected characters, distinctive settings, music, artwork, text, or assets from other games.
+- Review user-generated names, guild descriptions, images, and other content under clear rules.
+- Keep fictional cultures and organisations distinct from real-world protected groups; do not encourage real-world hatred or harassment.
+- Keep depictions non-graphic and age-appropriate; disclose content accurately for rating and storefront review.
+
+## 7. Global release compliance
+
+A worldwide release cannot be cleared by checking only the developer's home jurisdiction. Before enabling each territory, maintain a release checklist covering:
+- local consumer law, digital-content terms, refunds, taxes, and payment restrictions;
+- privacy, data protection, international data transfers, and retention;
+- child-safety and age-rating requirements;
+- platform/storefront rules and payment-provider terms;
+- accessibility and any applicable local content requirements;
+- language, customer support, and legally required disclosures.
+
+Use a region/platform compliance matrix. If a requirement is uncertain, obtain qualified local legal review before enabling sales or distribution in that region. Recheck policies at release and when material updates change payments, chat, data collection, or content.
+
+## 8. Technical safeguards and acceptance criteria
+
+- Server-authoritative validation for purchases, inventory, currency, progression, and sanctions.
+- Idempotent purchase processing and receipt verification.
+- Audit logs for purchases, refunds, moderation actions, and privileged administrator operations.
+- Anti-duplication and economy-integrity checks.
+- Reporting, blocking, muting, appeals, and moderator review are testable end-to-end.
+- Reports alone do not cause severe automatic punishment.
+- NPC knowledge and emotional reactions remain bounded by sources and experience.
+- The game remains enjoyable without purchases; no essential progression is paywalled.
+- Platform-specific payment integrations are tested separately on each supported storefront.
+- Data collection and retention match published privacy disclosures.
+
+## 9. Decision status
+
+**Approved design baseline:** positive emotional range; context-driven NPC reactions; age-appropriate romance; optional in-world merchant presentation; transparent real-money purchase confirmation; platform-compliant billing; fair monetisation; privacy and security safeguards; player reporting, evidence-based moderation, proportionate sanctions, and appeals.
+
+**Implementation status:** design specification only until the relevant systems are implemented, tested, and verified in the game repository/build.
+
+**Legal status:** not a guarantee of legality or store approval. Current local and international requirements must be reviewed before release.
