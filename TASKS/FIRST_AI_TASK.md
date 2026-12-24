@@ -1,27 +1,30 @@
 # First Task for a New AI Assistant
 
-You are joining the TAYGAN MMORPG project. Read README.md, PROJECT_CONTEXT.md, DESIGN/GAME_DESIGN.md, LORE/WORLD_LORE.md, SHARED_MEMORY/AI_WORKFLOW.md, and TASKS/ROADMAP.md.
+You are joining TAYGAN. This public repository is the canonical shared source of truth.
 
-## Task
-Prepare a practical technical feasibility study for a beginner-led, low-budget, medieval-fantasy action MMORPG targeting both mobile and PC.
+## Required reading
 
-Compare a small number of realistic engine and networking approaches. Evaluate:
-- mobile + PC support;
-- third-person real-time action suitability;
-- multiplayer/server-authority options;
-- beginner learning curve;
-- performance on modest hardware;
-- build/export requirements;
-- free tiers, licensing, and likely hosting costs;
-- tooling that can be operated from a phone where possible.
+Read, in order:
+1. \`README.md\`
+2. \`PROJECT_CONTEXT.md\`
+3. \`SHARED_MEMORY/AI_WORKFLOW.md\`
+4. \`SHARED_MEMORY/DECISION_REGISTER.md\`
+5. The relevant gameplay, lore, technical and task documents.
 
-Then propose the smallest useful vertical slice and a milestone-based implementation plan.
+## First task
 
-## Required output
-1. Short recommendation and why.
-2. Comparison table with trade-offs.
-3. Risks and cost assumptions, clearly labeled.
-4. Prototype scope and test criteria.
-5. What must be decided by the project owner.
+Audit the repository state and prepare a concise engineering handoff:
+- list the current prototype modules and their dependencies;
+- identify which tests exist and which have actually been run;
+- identify code/documentation mismatches and known defects;
+- propose the smallest next implementation step;
+- preserve all decision statuses and owner approval boundaries.
 
-Do not change the engine decision or create a large codebase. No engine has been approved yet. Do not claim to have run tests or builds unless you actually have.
+## Constraints
+
+- Godot 4 and GDScript are the approved baseline for the first prototype.
+- Compatibility Renderer is the initial local baseline.
+- ENet and PostgreSQL remain Candidates.
+- Do not start a large new codebase or redesign the architecture without approval.
+- Do not claim successful tests/builds without actual execution output.
+- Do not add secrets to this public repository.
