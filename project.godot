@@ -1,0 +1,14 @@
+; TAYGAN MMORPG — minimal Godot 4 project configuration
+; First prototype baseline: Compatibility renderer.
+; Platform driver support depends on the runtime.
+
+config_version=5
+
+[application]
+
+config/name="TAYGAN MMORPG"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"

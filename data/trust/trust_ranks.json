@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "status": "Candidate",
+  "description": "Prototype rank thresholds for Trust Core Stage 1. Values are configurable and are not approved game balance.",
+  "value_min": 0,
+  "value_max": 100,
+  "ranks": [
+    {"id": "stranger", "label": "Незнакомец", "min_value": 0, "max_value": 19},
+    {"id": "acquaintance", "label": "Знакомый", "min_value": 20, "max_value": 39},
+    {"id": "reliable", "label": "Надёжный", "min_value": 40, "max_value": 59},
+    {"id": "trusted", "label": "Доверенное лицо", "min_value": 60, "max_value": 79},
+    {"id": "ally", "label": "Близкий союзник", "min_value": 80, "max_value": 100}
+  ]
+}

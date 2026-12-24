@@ -1,83 +1,107 @@
 # TAYGAN MMORPG — Project Context
 
-**Project status:** concept and pre-production planning.  
-**Project name:** TAYGAN.  
-**Target platforms:** one shared game for mobile and PC.  
-**Project owner / intended in-game administrator name:** TAYGAN.
+**Project status:** pre-production + early local prototype scaffolds. The project is not a production-ready MMORPG.
+**Canonical repository:** https://github.com/kyrgyztaygan-glitch/code
+**Project owner / intended in-game administrator identity:** TAYGAN.
+**Target platforms:** one shared game for PC and Android. iOS remains Research.
 
 ## 1. Core vision
-Create a large medieval-fantasy anime-inspired action MMORPG with a third-person camera, real-time combat, multiple playable races, class specializations, exploration, dungeons/raids, crafting, trade, settlements, secrets, and a persistent shared world.
 
-The intended experience combines:
-- accessible action combat;
-- meaningful character development through talent choices;
-- exploration and hidden discoveries;
-- a living economy with player professions;
-- cooperative group content;
-- a world with layered history, rumors, and mysteries.
+TAYGAN is a medieval-fantasy, anime-inspired, third-person, real-time Action MMORPG with a persistent world, multiple playable peoples, flexible character development, exploration, dungeons, crafting, trade, settlements, factions and a society of NPCs.
+
+The world should exist independently of the player. NPCs and organizations have their own goals, routines, relationships and resources. Events can happen without the player, while player actions can also change the world. The player is a participant in the world, not its center.
 
 ## 2. Confirmed concept decisions
-- A single game concept is intended to support both mobile and PC, rather than separate unrelated games.
-- Visual direction: medieval fantasy with anime influence.
-- Camera: third-person.
-- Combat: real-time action.
-- Playable peoples discussed: humans, elves, dwarves, orcs, and potentially additional races.
-- Roles discussed: mages, swordsmen, tanks, archers, and other archetypes.
-- Enemies include goblins, demons, and bosses.
-- Group size discussed: approximately 10–15 players depending on activity, location, and difficulty. This is a design target, not a tested technical limit.
-- The world should contain a central city, many settlements, and the possibility of player-developed or player-owned cities. Around five such cities were initially discussed, but the final count is not fixed.
-- A region called the Union of Tribes is reached through a gate/teleport with a fee.
+
+- One shared game ecosystem is intended for PC and Android.
+- Visual direction: medieval fantasy with anime influence; third-person camera.
+- Combat direction: real-time Action Combat, Non-Target.
+- Playable peoples discussed: humans, elves, dwarves, orcs and potentially others.
+- Each playable race has its own starting settlement or starting region (**Approved**). Exact count, geography, names, population distribution and cross-region travel remain open.
+- Cultural origin may provide distinctive learning opportunities, traditions, context or early advantages, but must not lock a player out of other cultures' skills (**Approved**).
+- Character progression uses a broad, classless talent tree; players can combine branches and develop hybrid roles (**Approved**).
+- Roles such as swordsman, tank, mage and archer are archetypes, not mandatory starting classes.
+- Group size around 10–15 is a design target for suitable activities, not a tested server limit.
+- The world concept includes a central city, many settlements and player-developed/player-owned cities; the initially discussed count of about five is not final.
+- The Union of Tribes is reached through a paid gate/teleport; details remain to be designed.
 - Crafting and economy include professions such as blacksmithing and merchant/trading.
-- Some mechanisms and secrets are activated through player actions rather than obvious instructions.
-- Character talent choices influence class evolution. Example: a swordsman who emphasizes defense may evolve toward a heavy knight.
-- Cosmetic customization should include race-specific options, such as elf eyes and ears.
-- Talent reset was originally intended to require administrator permission; this rule needs review for fairness and player experience before implementation.
-- Hidden quests may exist in starting villages.
-- A secret faction called **Order of the Black Veil** exists only in selected cities, has a base, and may invite some players.
-- Lore includes a mysterious ancient Creator who is said to appear very rarely (rumored once to three times). Different races preserve distorted accounts of the past; one account says the Creator helped the first king and then disappeared.
-- The intended administrator identity in the game is TAYGAN, with broad administrative permissions. Exact admin tools, safeguards, and audit rules remain to be designed.
+- Hidden mechanisms and quests may depend on player actions and exploration.
+- The Order of the Black Veil is a secret faction present only in selected cities, with a base and possible invitations.
+- Lore includes an ancient Creator, whose history is remembered differently by different peoples. One account says the Creator helped the first king and then disappeared; conflicting accounts are intentional.
+- NPCs are intended to be inhabitants with individual identities, histories, routines, relationships, loyalties, knowledge and goals.
+- NPC knowledge is individual and spreads through social connections; information does not become globally known at once (**Approved**).
+- Rumors may lose or distort details across retellings, but distortion is not mandatory on every transmission (**Approved**).
+- Rumor is not proof of a specific crime; evidence provenance and investigation are separate systems (**Approved**).
+- NPC trust, community reputation, faction standing, fame/awareness, wanted status and bounty must remain distinct concepts.
+- The intended in-game administrator identity is TAYGAN. Exact permissions, authentication, safeguards and audit rules remain to be designed.
 
-## 3. Development constraints and working preferences
-- The project owner is a beginner programmer and prefers clear, complete, step-by-step deliverables.
-- Prefer free or free-tier tools where practical; clearly state quotas, limitations, and costs.
-- The owner's laptop is low-spec: Acer Aspire 325-45 (as described by the owner), Intel Celeron N4500, 8 GB RAM, Windows 11. Avoid assuming that heavy local builds, large local models, or high-end editor workflows will run smoothly.
-- The owner often works with AI on an Android phone and transfers code/files to a laptop manually.
-- Prioritize small, testable milestones and cloud/remote workflows when appropriate.
-- Do not promise that a full MMORPG can be produced quickly or without substantial engineering, hosting, testing, and ongoing costs.
+## 3. Current technical decisions and statuses
 
-## 4. Not yet decided — do not invent answers
-The following require research, prototypes, and owner approval:
-- game engine and rendering pipeline;
-- networking model, server authority, hosting provider, and operational cost;
-- exact target devices and minimum specifications;
-- combat feel, movement, targeting, cooldowns, and input scheme;
-- final list of races, classes, skills, and progression rates;
-- world map scale, regions, travel rules, and exact number of player cities;
-- PvE/PvP rules, death/defeat consequences, loot, and anti-griefing;
-- economy design, currency, trading restrictions, and anti-bot measures;
-- monetization (if any);
-- accessibility, localization, and moderation;
-- data privacy, account security, backups, anti-cheat, and admin audit logs.
+- **Godot 4 — Approved** for the prototype.
+- **GDScript — Approved** as the primary language for the first prototype.
+- **Compatibility Renderer — Approved** as the baseline for the first local prototype. OpenGL ES 3.0 on Android and OpenGL 3.3 on desktop.
+- **C# — Research** as a possible optimization option only after profiling; no speed-up is guaranteed.
+- **ENet — Candidate** for real-time gameplay networking.
+- **PostgreSQL — Candidate** for the first networked prototype; local offline mechanics tests can run without a database.
+- Server-authoritative architecture is the intended direction for important multiplayer state, combat outcomes, inventory, currency and progression.
+- Spatial Grid / Interest Management is the intended direction for filtering nearby entity updates.
+- Far NPCs should use Low-Tick or aggregate simulation; nearby significant NPCs can use fuller simulation.
+- iOS export and graphics API compatibility remain Research and require actual device/export testing.
+- Acer Aspire A325-45, Intel Celeron N4500, 8 GB RAM and integrated Intel UHD graphics are the low-end development baseline. 720p/30 FPS is a **Target for measurement**, not a guarantee or final minimum specification.
 
-## 5. Design principles
+### Data integrity principles
+
+- Unique individual item instances use server-generated \`item_instance_id\` UUIDs and a database UNIQUE constraint.
+- Stackable consumables are represented by quantities rather than a separate UUID per unit.
+- PostgreSQL WAL is the database durability log; application Audit Log is the business-action record; idempotency keys prevent duplicate processing. These are separate responsibilities.
+- Critical operation idempotency must be checked, executed and persisted atomically.
+- A duplicate UUID conflict rejects/rolls back only the disputed transaction; the original legitimate item remains untouched. Quarantine is only for a separately identified suspicious record after review.
+- Redis, if used, is a cache and not the sole permanent inventory store.
+
+## 4. Approved status taxonomy
+
+All durable project decisions use these statuses:
+
+- **Approved** — owner-approved decision; preserve unless the owner changes it.
+- **Candidate** — promising proposal awaiting validation; not final.
+- **Experimental** — mechanic or implementation being tested; not mandatory.
+- **Target** — measurement goal, not a guarantee.
+- **Research** — requires separate investigation; support is not confirmed.
+
+Only the project owner can approve or revoke major decisions. Every status change must record a reason and date.
+
+## 5. Prototype work already represented in this repository
+
+The migrated project scaffolds include:
+- region state and local world-event simulation;
+- data-driven NPC mentor access checks;
+- in-memory Trust Core;
+- Evidence Registry and EvidenceValidator;
+- rumor records, per-NPC knowledge profiles and social-connection propagation;
+- JSON configuration and headless test scripts for these modules.
+
+These are early prototypes, not production services. Persistence, networking, security boundaries, full integration and actual Godot execution remain incomplete. Test status is recorded in \`docs/testing/verification-status.md\`; do not claim tests passed until they have been run.
+
+## 6. Important open design areas
+
+- Full race list, world geography, region count and travel rules.
+- Detailed combat feel, movement, input, hit detection, stamina/resource rules and PvP.
+- Talent-tree content, progression rates, evolutions and reset policy.
+- City ownership, governance, taxation, conflict and abuse prevention.
+- Economy simulation, resource generation, prices, sinks, trading and bot resistance.
+- Investigation case workflow and verdict rules.
+- NPC personality, biography, secrets, faction loyalties, corruption and counterplay.
+- Dragon/Dragonite ecology, mutating cultist dungeons, Mana Stones, shadow markets, informants and item-rarity progression (see DESIGN/WORLD_EXPLORATION_AND_CREATURES.md; status varies by concept).
+- Organization-specific information networks, wanted status and bounty calculations.
+- Production hosting, operations, security, privacy, moderation, backups and costs.
+
+## 7. Development constraints and principles
+
 1. Build a small playable vertical slice before attempting a huge world.
-2. Mobile and PC must share a coherent design, while input/UI can adapt to each platform.
-3. Server authority should be considered for important multiplayer state, economy, and progression.
-4. Avoid pay-to-win design unless explicitly approved after careful evaluation.
-5. Secrets should reward exploration without making essential progression unfairly obscure.
-6. Admin power must be protected by authentication, logging, and safeguards.
-7. Performance and network requirements must be measured on representative low-end devices.
-8. Every major system should have a documented purpose, risks, and test plan.
-
-## 6. Current first milestone
-Research and recommend a feasible engine + networking architecture for a beginner-led, low-budget, cross-platform MMORPG prototype. Then define a minimal vertical slice:
-- one small test area;
-- one playable character;
-- third-person camera and basic movement;
-- one basic combat loop;
-- one enemy type;
-- simple health/UI;
-- local test first, then a small multiplayer proof of concept;
-- profiling on modest hardware.
-
-No engine or architecture is approved yet. Present options with trade-offs and wait for owner approval before locking the choice.
+2. Keep mobile and PC coherent while adapting input and UI per platform.
+3. Measure performance on representative devices; do not invent performance guarantees.
+4. Prefer free/free-tier tools where practical and state quotas/costs clearly.
+5. Use small, testable milestones and complete run instructions.
+6. Keep client input separate from authoritative game state.
+7. Do not add secrets, credentials, API keys, tokens or private personal data to this public repository.
+8. Do not silently promote Candidate/Experimental/Target/Research items to Approved.

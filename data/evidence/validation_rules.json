@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "status": "Candidate",
+  "description": "Prototype validation policy; not final gameplay balance.",
+  "direct_categories": {
+    "item": {"requires_authenticated_item_instance": true, "requires_authentic_source": true},
+    "document": {"requires_valid_official_signature": true, "requires_authentic_source": true}
+  },
+  "indirect_categories": {
+    "testimony": {"minimum_additional_independent_source_groups": 1},
+    "rumor": {"minimum_additional_independent_source_groups": 1},
+    "event": {"minimum_additional_independent_source_groups": 1}
+  },
+  "indirect_rule_note": "The target record's source group plus at least one different authentic source group gives two distinct groups in total. Repeated reports from the same source_group_id count once.",
+  "conflict_policy": "Any conflicting claim with the same claim_key and claim_scope prevents automatic verification. The validator reports both claims and does not select which is true."
+}
