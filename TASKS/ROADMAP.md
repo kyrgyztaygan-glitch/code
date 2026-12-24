@@ -48,8 +48,14 @@ The roadmap is a planning proposal, not a promise of delivery dates. Complete an
 - [ ] Basic NPCs with schedules, occupations, relationships, memories, and information sources.
 - [ ] Event lifecycle: trigger, awareness, NPC response, player opportunity, resolution, consequences, and memory.
 - [ ] Prototype a household, community, or local trade event that can resolve without player involvement.
-- [ ] Prototype a hidden interaction.
+- [ ] Prototype a hidden interaction and one authored hidden location/discovery.
 - [ ] Validate that NPCs do not know information without a plausible source.
+- [ ] Prototype rumours with source, delay, confidence, distortion, and recipient-specific interpretation.
+- [ ] Prototype an NPC manager reviewing a rumour against guild/player records.
+- [ ] Prototype rank-based assignment eligibility and an evidence-based exceptional review.
+- [ ] Represent guild charter acknowledgement and assignment-specific risk agreements.
+- [ ] Prototype warning, rule breach, and proportionate guild penalty flow.
+- [ ] Prototype personality-dependent but explainable NPC decisions.
 
 ## Stage 6 — Interconnected economy and professions
 - [ ] First gathering/crafting profession.
@@ -67,7 +73,10 @@ The roadmap is a planning proposal, not a promise of delivery dates. Complete an
 - [ ] Add caravans, trade routes, and supply disruptions.
 - [ ] Develop race histories and conflicting accounts.
 - [ ] Design the Order of the Black Veil.
-- [ ] Add selected hidden quests and mechanisms.
+- [ ] Decide and document whether Black Raven is the same organisation, an alias, an ally, or a rival of the Order of the Black Veil.
+- [ ] Add selected hidden quests, locations, mechanisms, and legendary-progression discoveries.
+- [ ] Prototype public disclosure of a discovery spreading through social networks.
+- [ ] Prototype Black Raven recruitment and staged pursuit branches, including party members who are informed witnesses.
 - [ ] Add political, legal, cultural, and regional event chains.
 - [ ] Design boss encounters and larger group content.
 - [ ] Expand regions only after performance and server costs are understood.
