@@ -32,6 +32,7 @@ Only the project owner can approve or revoke major decisions. Every status chang
 | Idempotency | Atomic server-side key check, operation and persistence | Approved | In one transaction; durable scope required. |
 | Data logs | Distinguish PostgreSQL WAL and application Audit Log | Approved | Redis is cache only, not sole permanent storage. |
 | Duplicate UUID handling | Roll back disputed transaction; preserve original item; log incident | Approved | Quarantine only separately detected suspicious records after review; no automatic account lock. |
+| Network load target | 50+ connected clients and 30–60 Hz experimental update range | Target | Requires load testing; not a capacity guarantee. |
 
 ## 3. Gameplay decisions
 
@@ -85,7 +86,21 @@ Only the project owner can approve or revoke major decisions. Every status chang
 | Investigation outcomes | Candidate | INCONCLUSIVE, CONFLICTED, RESOLVED_GUILTY, FAILED; FAILED only for proven intentional fabrication/knowing false accusation. |
 | Trust consequences | Candidate | Apply once after authoritative verdict; honest error or insufficient evidence should not trigger malicious-fabrication penalty. |
 
-## 7. Prototype implementation status
+## 7. Additional world and content systems
+
+| Topic | Decision | Status | Limits |
+|---|---|---|---|
+| World exploration and randomization | Exploration is a core world pillar; randomized/discovered content is part of the direction | Approved | Exact generation rules, map persistence and seed model remain open. |
+| Dragons and Dragonites | Dragon-related creatures/ecology | Candidate | Species, behavior, habitats and role in lore require design. |
+| Dragon habitats | High-altitude zones, nesting areas and eggs | Candidate | Spawn ecology, breeding and interactions are not finalized. |
+| Mountain route barriers | Powerful creatures may naturally discourage beginner access to dangerous high-altitude routes | Candidate | Must not become an arbitrary invisible wall or unfair progression lock. |
+| Mutating Cultist Dungeons | Cultist activity may alter dungeon monsters | Candidate | Frequency, counterplay and consequences require testing. |
+| Mana Stones | Cultist cells may use Mana Stones to mutate/evolve monsters | Candidate | Exact magic rules and balance remain open. |
+| Item rarity tiers | Common, Uncommon, Rare, Epic, Legendary, Mythic | Candidate | Preliminary taxonomy only; drop rates, power and progression not approved. |
+| Shadow markets / informants | Hidden NPC networks and faction-linked markets | Candidate | Access, trust, evidence and organization rules need design. |
+| Player moral paths | Player actions may lead communities to see them as protector or destroyer | Candidate | Avoid a single universal morality meter; reputation remains context-specific. |
+
+## 8. Prototype implementation status
 
 - RegionState / WorldSimulation: local in-memory scaffold; event formulas Experimental.
 - MentorTrainingService: data-driven access check; does not grant skills or persist progress.
@@ -95,7 +110,7 @@ Only the project owner can approve or revoke major decisions. Every status chang
 - RumorPropagationService: in-memory only; social graph is explicitly registered; detail precision decays deterministically while literal details remain unchanged.
 - No production backend, MMO networking, durable world persistence or complete game is implemented.
 
-## 8. Validation and governance rules
+## 9. Validation and governance rules
 
 1. Candidate is not final.
 2. Experimental is not mandatory.
