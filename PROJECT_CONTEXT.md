@@ -14,7 +14,8 @@ The intended experience combines:
 - exploration and hidden discoveries;
 - a living economy with player professions;
 - cooperative group content;
-- a world with layered history, rumors, and mysteries.
+- a world with layered history, rumours, and mysteries;
+- autonomous social and faction responses to player discoveries and decisions.
 
 ## 2. Confirmed concept decisions
 - A single game concept is intended to support both mobile and PC, rather than separate unrelated games.
@@ -34,8 +35,14 @@ The intended experience combines:
 - Talent reset was originally intended to require administrator permission; this rule needs review for fairness and player experience before implementation.
 - Hidden quests may exist in starting villages.
 - A secret faction called **Order of the Black Veil** exists only in selected cities, has a base, and may invite some players.
-- Lore includes a mysterious ancient Creator who is said to appear very rarely (rumored once to three times). Different races preserve distorted accounts of the past; one account says the Creator helped the first king and then disappeared.
-- The intended administrator identity in the game is TAYGAN, with broad administrative permissions. Exact admin tools, safeguards, and audit rules remain to be designed.
+- A further shadow organisation referred to by the owner as **Black Raven / Чёрный Ворон** may respond to publicised discoveries by attempting recruitment or initiating a persistent pursuit storyline. Its exact identity and relationship to the Order of the Black Veil are not yet decided; do not merge the names without approval.
+- Public disclosure of a hidden discovery can spread through NPC and player social networks. If the information plausibly reaches the shadow organisation, it may take interest in the discoverer and other informed witnesses.
+- Shadow-faction storylines may branch into recruitment or pursuit, with staged escalation, player counterplay, and consequences for the wider group.
+- NPC rumours are incomplete and may be delayed or distorted. They prompt investigation, not automatic certainty. NPCs check available evidence and records before important decisions.
+- Guilds may review repeated low-tier paid contracts when a party has outgrown them and the conduct conflicts with communicated guild rules. Warnings precede proportionate penalties; simply entering an easy dungeon is not automatically misconduct.
+- Official guild assignments use rank and demonstrated capability requirements. An A-rank character/party ordinarily cannot receive an S-rank contract when capability is insufficient. Exceptional review may consider verified hidden abilities or legendary talent paths without automatically changing the character's formal rank.
+- Guild registration may include acknowledgement of the charter, conduct rules, contract/reward terms, and general risks. A separate assignment-specific risk agreement may be required for exceptional high-risk permission; general registration is not blanket consent to every future hazard.
+- NPC personalities, goals, loyalties, relationships, and principles influence how they interpret rumours and exercise discretion, while documented rules and evidence remain relevant.
 - The world is intended to simulate autonomous NPC lives and causal events across personal, household, community, economic, political, cultural, and regional domains. NPCs may continue resolving events without player involvement.
 - The economy is interconnected: gathering, farming, crafting, alchemy, healing services, trade, transport, households, guilds, and governments influence one another.
 - Alchemy includes collaborative research of remedies for fictional treatable illnesses, followed by production and sale through player/NPC markets. This is a gameplay and economic chain, not just a vendor menu.
@@ -64,6 +71,11 @@ The following require research, prototypes, and owner approval:
 - final list of races, classes, skills, and progression rates;
 - world map scale, regions, travel rules, and exact number of player cities;
 - PvE/PvP rules, death/defeat consequences, loot, and anti-griefing;
+- exact guild warning thresholds, fine amounts, contract eligibility formulas, and appeal/review procedures;
+- exact rank thresholds and capability evaluation formula;
+- exact registration and risk-agreement wording and any loss-compensation rules;
+- whether Black Raven and the Order of the Black Veil are the same, allied, rival, or otherwise connected;
+- exact faction escalation pacing, recruitment criteria, and story resolution rules;
 - economy design details, currency, trading restrictions, and anti-bot measures;
 - monetization (if any);
 - accessibility, localization, and moderation;
@@ -80,6 +92,9 @@ The following require research, prototypes, and owner approval:
 8. Every major system should have a documented purpose, risks, and test plan.
 9. Simulate events through plausible causes, actors, information sources, resources, and consequences; do not make the player the centre of every event.
 10. Keep NPC knowledge, personal trust, public reputation, and faction standing distinct.
+11. Treat rumours as uncertain information, not proof; record plausible sources and verify important claims.
+12. Make guild permissions and penalties traceable to published rules, demonstrated capability, and documented decisions.
+13. Let hidden discoveries create persistent, branching consequences without making every secret trigger the same faction response.
 
 ## 7. Current first milestone
 Research and recommend a feasible engine + networking architecture for a beginner-led, low-budget, cross-platform MMORPG prototype. Then define a minimal vertical slice:
@@ -94,5 +109,6 @@ Research and recommend a feasible engine + networking architecture for a beginne
 
 No engine or architecture is approved in this document yet. Present options with trade-offs and wait for owner approval before locking the choice.
 
-## 8. Living-world design reference
-See [DESIGN/LIVING_WORLD_AND_ECONOMY.md](DESIGN/LIVING_WORLD_AND_ECONOMY.md) for the event catalogue, NPC simulation rules, alchemy research and production chain, market interactions, health-event exclusions, implementation stages, and acceptance criteria.
+## 8. Living-world design references
+- See [DESIGN/LIVING_WORLD_AND_ECONOMY.md](DESIGN/LIVING_WORLD_AND_ECONOMY.md) for the event catalogue, NPC simulation rules, alchemy research and production chain, market interactions, health-event exclusions, implementation stages, and acceptance criteria.
+- See [DESIGN/SOCIAL_INTELLIGENCE_GUILD_ACCESS_AND_SHADOW_FACTIONS.md](DESIGN/SOCIAL_INTELLIGENCE_GUILD_ACCESS_AND_SHADOW_FACTIONS.md) for rumours, guild oversight, ranked assignment permissions, risk agreements, hidden discoveries, and branching Black Raven story arcs.
