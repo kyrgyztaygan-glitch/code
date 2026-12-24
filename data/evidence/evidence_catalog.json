@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "status": "Candidate",
+  "description": "Prototype evidence categories and initial reliability coefficients. Values are not truth probabilities or approved balance.",
+  "types": [
+    {"id": "document", "label": "Документ", "initial_reliability": 0.55, "requires_item_instance": false},
+    {"id": "testimony", "label": "Свидетельство", "initial_reliability": 0.35, "requires_item_instance": false},
+    {"id": "item", "label": "Материальная улика", "initial_reliability": 0.65, "requires_item_instance": true},
+    {"id": "event", "label": "Зафиксированное событие", "initial_reliability": 0.50, "requires_item_instance": false}
+  ]
+}
