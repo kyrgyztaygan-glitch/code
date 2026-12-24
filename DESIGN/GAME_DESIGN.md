@@ -66,6 +66,7 @@ Never put admin credentials or private keys in this public repository.
 - Detailed gameplay systems: docs/gdd/systems.md
 - Living-world life cycle: docs/gdd/world-life-cycle.md
 - NPC autonomy: DESIGN/LIVING_WORLD_AND_NPC_AUTONOMY.md
+- Exploration and creatures: DESIGN/WORLD_EXPLORATION_AND_CREATURES.md
 - Investigation and evidence: DESIGN/INVESTIGATION_SYSTEM.md and docs/evidence-validation.md
 - World lore: LORE/WORLD_LORE.md
 - Technical architecture: docs/tech/architecture.md
