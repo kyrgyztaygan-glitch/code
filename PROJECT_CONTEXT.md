@@ -36,8 +36,18 @@ The intended experience combines:
 - A secret faction called **Order of the Black Veil** exists only in selected cities, has a base, and may invite some players.
 - Lore includes a mysterious ancient Creator who is said to appear very rarely (rumored once to three times). Different races preserve distorted accounts of the past; one account says the Creator helped the first king and then disappeared.
 - The intended administrator identity in the game is TAYGAN, with broad administrative permissions. Exact admin tools, safeguards, and audit rules remain to be designed.
+- The world is intended to simulate autonomous NPC lives and causal events across personal, household, community, economic, political, cultural, and regional domains. NPCs may continue resolving events without player involvement.
+- The economy is interconnected: gathering, farming, crafting, alchemy, healing services, trade, transport, households, guilds, and governments influence one another.
+- Alchemy includes collaborative research of remedies for fictional treatable illnesses, followed by production and sale through player/NPC markets. This is a gameplay and economic chain, not just a vendor menu.
 
-## 3. Development constraints and working preferences
+## 3. Health-event boundaries
+- Kings, queens, and ordinary residents may experience fictional, non-graphic, treatable illnesses.
+- Appropriate remedies may be researched and crafted through alchemy, potentially with collaboration between players and NPC specialists.
+- The project excludes disability systems, permanent impairment, and comparable conditions as gameplay or narrative mechanics.
+- Health events should focus on treatment, research, ingredient supply, cooperation, and social/economic consequences. Avoid graphic descriptions.
+- Do not assume every condition has one universal instant cure; different fictional conditions may require distinct research and remedies.
+
+## 4. Development constraints and working preferences
 - The project owner is a beginner programmer and prefers clear, complete, step-by-step deliverables.
 - Prefer free or free-tier tools where practical; clearly state quotas, limitations, and costs.
 - The owner's laptop is low-spec: Acer Aspire 325-45 (as described by the owner), Intel Celeron N4500, 8 GB RAM, Windows 11. Avoid assuming that heavy local builds, large local models, or high-end editor workflows will run smoothly.
@@ -45,7 +55,7 @@ The intended experience combines:
 - Prioritize small, testable milestones and cloud/remote workflows when appropriate.
 - Do not promise that a full MMORPG can be produced quickly or without substantial engineering, hosting, testing, and ongoing costs.
 
-## 4. Not yet decided — do not invent answers
+## 5. Not yet decided — do not invent answers
 The following require research, prototypes, and owner approval:
 - game engine and rendering pipeline;
 - networking model, server authority, hosting provider, and operational cost;
@@ -54,22 +64,24 @@ The following require research, prototypes, and owner approval:
 - final list of races, classes, skills, and progression rates;
 - world map scale, regions, travel rules, and exact number of player cities;
 - PvE/PvP rules, death/defeat consequences, loot, and anti-griefing;
-- economy design, currency, trading restrictions, and anti-bot measures;
+- economy design details, currency, trading restrictions, and anti-bot measures;
 - monetization (if any);
 - accessibility, localization, and moderation;
 - data privacy, account security, backups, anti-cheat, and admin audit logs.
 
-## 5. Design principles
+## 6. Design principles
 1. Build a small playable vertical slice before attempting a huge world.
 2. Mobile and PC must share a coherent design, while input/UI can adapt to each platform.
 3. Server authority should be considered for important multiplayer state, economy, and progression.
 4. Avoid pay-to-win design unless explicitly approved after careful evaluation.
-5. Secrets should reward exploration without making essential progression unfairly obscure.
+5. Secrets should reward exploration without making essential content unfairly obscure.
 6. Admin power must be protected by authentication, logging, and safeguards.
 7. Performance and network requirements must be measured on representative low-end devices.
 8. Every major system should have a documented purpose, risks, and test plan.
+9. Simulate events through plausible causes, actors, information sources, resources, and consequences; do not make the player the centre of every event.
+10. Keep NPC knowledge, personal trust, public reputation, and faction standing distinct.
 
-## 6. Current first milestone
+## 7. Current first milestone
 Research and recommend a feasible engine + networking architecture for a beginner-led, low-budget, cross-platform MMORPG prototype. Then define a minimal vertical slice:
 - one small test area;
 - one playable character;
@@ -80,4 +92,7 @@ Research and recommend a feasible engine + networking architecture for a beginne
 - local test first, then a small multiplayer proof of concept;
 - profiling on modest hardware.
 
-No engine or architecture is approved yet. Present options with trade-offs and wait for owner approval before locking the choice.
+No engine or architecture is approved in this document yet. Present options with trade-offs and wait for owner approval before locking the choice.
+
+## 8. Living-world design reference
+See [DESIGN/LIVING_WORLD_AND_ECONOMY.md](DESIGN/LIVING_WORLD_AND_ECONOMY.md) for the event catalogue, NPC simulation rules, alchemy research and production chain, market interactions, health-event exclusions, implementation stages, and acceptance criteria.
