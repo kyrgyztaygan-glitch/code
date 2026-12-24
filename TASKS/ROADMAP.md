@@ -111,3 +111,21 @@ Integrate and test the NPC psychology foundation in a runnable Godot 4 project. 
 - [ ] Balance ordinary-material purchases and trust discounts; test for arbitrage, pay-to-win pressure, and market distortion.
 - [ ] Defer detailed orc and other race/culture expansion until core design and technical foundations are stable.
 
+
+
+## Stage 10 — Persistent world, server foundation, and dungeon ecology (design direction approved; implementation pending)
+- [ ] Create a small local simulation that advances world state while no players are connected.
+- [ ] Persist event timestamps, causal history, and state needed for offline catch-up.
+- [ ] Implement idempotent background event processing and bounded catch-up batches.
+- [ ] Prototype one region with active and background simulation modes.
+- [ ] Prototype one dungeon with origin, mana source, saturation, containment, and state transitions.
+- [ ] Prototype a breach as a regional event with NPC/guild/government responses.
+- [ ] Validate that NPC knowledge and responses use plausible information and available resources.
+- [ ] Compare Compute Engine, container deployment, Kubernetes, and Agones only against measured prototype needs.
+- [ ] Deploy a small remote authoritative test server with budget alerts and no production credentials in source control.
+- [ ] Test persistence, reconnect, restart recovery, monitoring, backups, and restoration.
+- [ ] Load-test before setting player capacity or production availability promises.
+- [ ] Keep cloud provider, region topology, database, engine, network protocol, and production budget open until research and prototypes support a decision.
+
+## Immediate execution priority
+Build the smallest end-to-end playable and persistent slice: one test region, one character, basic movement/interactions, one NPC, one dungeon, one mana/containment event, offline time advancement, save/load, and a small remote multiplayer proof of concept. Avoid expanding the world map or multiplying content before this loop is validated.
