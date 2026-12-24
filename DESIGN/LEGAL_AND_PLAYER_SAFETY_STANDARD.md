@@ -52,18 +52,38 @@ Dark storylines, crime, corruption, prejudice, political conflict, loss, and bet
 - Display the exact item, total price, currency, and relevant conditions before confirmation. No deceptive urgency, misleading scarcity, or hidden recurring charges.
 - Provide purchase history, receipts, support contact, and applicable cancellation/refund information.
 
-### 3.2 In-world merchant presentation
+### 3.2 Restricted catalogue for the special NPC merchant
+The special merchant's real-money catalogue is deliberately small and fixed in scope. The baseline catalogue may contain only:
+- purely cosmetic character outfits and appearance variations;
+- purely cosmetic weapon/armour skins that do not change statistics, hitboxes, attack effects, visibility advantages, or gameplay performance;
+- cosmetic emotes, poses, and non-competitive social animations;
+- cosmetic mounts or companion appearances only where they provide no speed, carrying, combat, gathering, access, or other gameplay advantage;
+- cosmetic profile decorations, titles, banners, and visual effects that do not imply a gameplay rank or grant privileges.
+
+The catalogue must not sell:
+- levels, experience, talent points, skill unlocks, stat increases, or progression skips;
+- weapons, armour, tools, crafting materials, consumables, healing items, or combat advantages;
+- premium currency bundles intended to purchase gameplay power;
+- loot boxes, paid random draws, mystery packs, or other paid chance-based rewards;
+- extra attempts, paid resurrection, paid access to exclusive power progression, or competitive advantages;
+- items that can be converted into real money or redeemed for cash or cash-equivalent value.
+
+Purchased cosmetics should be account-bound by default and not transferable, tradeable, auctionable, or dismantlable into valuable gameplay resources. Any future exception requires a separate legal, platform, fraud, and economy review before approval.
+
+All cosmetic items must be obtainable without misleading claims. The game may offer separate earned-in-game cosmetics through play, crafting, achievements, and events. Paid cosmetics must not be required to complete quests, enter areas, join organisations, or participate in meaningful content.
+
+### 3.3 In-world merchant presentation
 A special NPC merchant may act as the fictional storefront:
 1. The player chooses an optional shop dialogue category.
-2. The merchant presents clearly described products.
-3. Before payment, the interface clearly identifies that this is a real-money purchase and displays the actual price and platform/payment provider.
+2. The merchant presents only the restricted cosmetic products defined in section 3.2.
+3. Before payment, the interface clearly identifies that this is a real-money purchase and displays the actual price, currency, item description, and platform/payment provider.
 4. The transaction is completed using the payment method required or permitted by the distribution platform and the user's region.
-5. The server validates the transaction receipt before granting the item.
+5. The server validates the transaction receipt before granting the cosmetic item.
 6. The grant is idempotent, logged, and recoverable after connection failure.
 
 The NPC is presentation and narrative framing only. It does not change the legal nature of a real-money digital purchase and must not disguise the payment or bypass storefront billing rules.
 
-### 3.3 Platform-aware payment architecture
+### 3.4 Platform-aware payment architecture
 Use a provider abstraction so each platform can use its permitted payment flow:
 - Steam builds: integrate Steam's required in-game purchase flow and Steam Wallet where applicable.
 - Google Play builds: use Google Play Billing for digital goods/features unless a documented policy exception applies.
@@ -72,7 +92,7 @@ Use a provider abstraction so each platform can use its permitted payment flow:
 
 For cross-platform entitlements, maintain a server-side purchase ledger and verify each platform's rules for cross-platform access. Never assume that a payment method permitted on one platform is permitted on another.
 
-### 3.4 Financial controls
+### 3.5 Financial controls
 - Never store raw card details on TAYGAN servers.
 - Use established payment processors/storefront billing.
 - Protect purchase endpoints against replay, duplicate grants, forged receipts, and account takeover.
@@ -157,10 +177,11 @@ Use a region/platform compliance matrix. If a requirement is uncertain, obtain q
 - The game remains enjoyable without purchases; no essential progression is paywalled.
 - Platform-specific payment integrations are tested separately on each supported storefront.
 - Data collection and retention match published privacy disclosures.
+- The special merchant sells only the non-transferable cosmetic categories in section 3.2; automated tests reject any product flagged as progression, power, consumable, currency, or randomised reward.
 
 ## 9. Decision status
 
-**Approved design baseline:** positive emotional range; context-driven NPC reactions; age-appropriate romance; optional in-world merchant presentation; transparent real-money purchase confirmation; platform-compliant billing; fair monetisation; privacy and security safeguards; player reporting, evidence-based moderation, proportionate sanctions, and appeals.
+**Approved design baseline:** positive emotional range; context-driven NPC reactions; age-appropriate romance; optional in-world merchant presentation with a restricted cosmetic-only catalogue; transparent real-money purchase confirmation; platform-compliant billing; fair monetisation; privacy and security safeguards; player reporting, evidence-based moderation, proportionate sanctions, and appeals.
 
 **Implementation status:** design specification only until the relevant systems are implemented, tested, and verified in the game repository/build.
 
