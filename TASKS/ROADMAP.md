@@ -96,3 +96,18 @@ The roadmap is a planning proposal, not a promise of delivery dates. Complete an
 
 ## Immediate next task
 Integrate and test the NPC psychology foundation in a runnable Godot 4 project. Then add a small scenario with two contrasting NPCs, a delayed rumour, independent trust/respect values, and an event that interrupts a daily routine. Continue engine/network feasibility work before expanding to full MMORPG scope.
+
+
+## Stage 9 — Progression fairness, discoveries, and appearance (design approved; implementation pending)
+- [ ] Specify and prototype alternative progression routes: wealth/convenience versus exploration/mastery/knowledge.
+- [ ] Define legendary specialisation unlock conditions and verify that they cannot be purchased.
+- [ ] Prototype one multi-stage hidden discovery with distributed clues, source provenance, journal preservation, location inference, unusual entrance, and final trial.
+- [ ] Create a small earned-mask collection with distinctive non-combat utility.
+- [ ] Prototype a unified appearance data model for player and NPC equipment.
+- [ ] Build a weapon/equipment preview with rotation/zoom and relevant first-/third-person views.
+- [ ] Validate that cosmetic skins do not change gameplay values, hitboxes, visibility advantage, or combat performance.
+- [ ] Prototype NPC visual identity variations by occupation, region, organisation, history, and personal taste.
+- [ ] Prototype prejudice and evidence-based social change with varied NPC reactions and delayed information spread.
+- [ ] Balance ordinary-material purchases and trust discounts; test for arbitrage, pay-to-win pressure, and market distortion.
+- [ ] Defer detailed orc and other race/culture expansion until core design and technical foundations are stable.
+
