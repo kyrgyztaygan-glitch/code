@@ -47,6 +47,20 @@ The intended experience combines:
 - The economy is interconnected: gathering, farming, crafting, alchemy, healing services, trade, transport, households, guilds, and governments influence one another.
 - Alchemy includes collaborative research of remedies for fictional treatable illnesses, followed by production and sale through player/NPC markets. This is a gameplay and economic chain, not just a vendor menu.
 
+### 2.1 Approved NPC psychology and knowledge rules
+- Every NPC, including ordinary residents and rulers, has an individual history, personal knowledge, motives, relationships, and ongoing activities. Family/household relationships are represented where appropriate.
+- NPCs have individual goals and intentions; no two NPCs are required to react identically to the same event.
+- NPC emotional reactions depend on personality, interpretation, current circumstances, and personal stakes.
+- Relationships use separate dimensions such as trust, respect, liking, gratitude, fear, suspicion, and resentment; they are not collapsed into one friendship score.
+- Trust and personal regard are earned through consistent, meaningful behaviour, keeping promises, and fulfilling relevant obligations. Full trust is not granted by a single generic interaction.
+- An NPC with harmful or selfish motives may still trust or favour a player; trust does not imply goodness or shared values.
+- NPCs can learn through observation and practice, and have habits and routines that adapt to disruptions.
+- NPCs only know what they have perceived, experienced, remembered, or received through plausible information channels by the current simulation time. They cannot read hidden server state or know future events.
+- NPC personality traits are comparatively stable; mood and immediate opinions can change faster, while trust, habits, and deep values change through accumulated experience.
+- NPCs can make mistakes, misunderstand information, forget details, and hold inaccurate beliefs.
+- All NPCs have individual identity; computational detail may vary with relevance and distance without removing their agency or causal continuity.
+- See [DESIGN/NPC_PSYCHOLOGY_AND_HUMAN_BEHAVIOR.md](DESIGN/NPC_PSYCHOLOGY_AND_HUMAN_BEHAVIOR.md) for the approved design foundation and prototype architecture.
+
 ## 3. Health-event boundaries
 - Kings, queens, and ordinary residents may experience fictional, non-graphic, treatable illnesses.
 - Appropriate remedies may be researched and crafted through alchemy, potentially with collaboration between players and NPC specialists.
@@ -79,7 +93,9 @@ The following require research, prototypes, and owner approval:
 - economy design details, currency, trading restrictions, and anti-bot measures;
 - monetization (if any);
 - accessibility, localization, and moderation;
-- data privacy, account security, backups, anti-cheat, and admin audit logs.
+- data privacy, account security, backups, anti-cheat, and admin audit logs;
+- final NPC trait weights, emotional equations, memory capacity/forgetting rules, and action utility formulas;
+- full NPC family-generation rules and the exact depth of simulation for each population tier.
 
 ## 6. Design principles
 1. Build a small playable vertical slice before attempting a huge world.
@@ -95,6 +111,8 @@ The following require research, prototypes, and owner approval:
 11. Treat rumours as uncertain information, not proof; record plausible sources and verify important claims.
 12. Make guild permissions and penalties traceable to published rules, demonstrated capability, and documented decisions.
 13. Let hidden discoveries create persistent, branching consequences without making every secret trigger the same faction response.
+14. NPC decision-making must use only the observations and knowledge supplied to that NPC; never expose omniscient world state or future events to its reasoning layer.
+15. Separate authoritative simulation from visual presentation. PC and mobile graphics may differ in fidelity, but gameplay rules, NPC decisions, and player capabilities must remain equivalent.
 
 ## 7. Current first milestone
 Research and recommend a feasible engine + networking architecture for a beginner-led, low-budget, cross-platform MMORPG prototype. Then define a minimal vertical slice:
@@ -112,3 +130,4 @@ No engine or architecture is approved in this document yet. Present options with
 ## 8. Living-world design references
 - See [DESIGN/LIVING_WORLD_AND_ECONOMY.md](DESIGN/LIVING_WORLD_AND_ECONOMY.md) for the event catalogue, NPC simulation rules, alchemy research and production chain, market interactions, health-event exclusions, implementation stages, and acceptance criteria.
 - See [DESIGN/SOCIAL_INTELLIGENCE_GUILD_ACCESS_AND_SHADOW_FACTIONS.md](DESIGN/SOCIAL_INTELLIGENCE_GUILD_ACCESS_AND_SHADOW_FACTIONS.md) for rumours, guild oversight, ranked assignment permissions, risk agreements, hidden discoveries, and branching Black Raven story arcs.
+- See [DESIGN/NPC_PSYCHOLOGY_AND_HUMAN_BEHAVIOR.md](DESIGN/NPC_PSYCHOLOGY_AND_HUMAN_BEHAVIOR.md) for individual NPC psychology, relationships, bounded knowledge, social learning, routines, and the first code foundation.
