@@ -9,11 +9,12 @@ This is the **canonical public repository** and shared source of truth for TAYGA
 3. [docs/gdd/systems.md](docs/gdd/systems.md) — detailed gameplay systems and progression.
 4. [docs/gdd/world-life-cycle.md](docs/gdd/world-life-cycle.md) — autonomous world and regional event loop.
 5. [DESIGN/LIVING_WORLD_AND_NPC_AUTONOMY.md](DESIGN/LIVING_WORLD_AND_NPC_AUTONOMY.md) — NPC agency, hidden identities and organizations.
-6. [DESIGN/INVESTIGATION_SYSTEM.md](DESIGN/INVESTIGATION_SYSTEM.md) — proposed investigation workflow.
-7. [LORE/WORLD_LORE.md](LORE/WORLD_LORE.md) — worldbuilding and narrative constraints.
-8. [SHARED_MEMORY/AI_WORKFLOW.md](SHARED_MEMORY/AI_WORKFLOW.md) — collaboration rules.
-9. [SHARED_MEMORY/DECISION_REGISTER.md](SHARED_MEMORY/DECISION_REGISTER.md) — durable decision statuses.
-10. [TASKS/ROADMAP.md](TASKS/ROADMAP.md) — development stages.
+6. [DESIGN/WORLD_EXPLORATION_AND_CREATURES.md](DESIGN/WORLD_EXPLORATION_AND_CREATURES.md) — exploration, dragons, dungeons and content candidates.
+7. [DESIGN/INVESTIGATION_SYSTEM.md](DESIGN/INVESTIGATION_SYSTEM.md) — proposed investigation workflow.
+8. [LORE/WORLD_LORE.md](LORE/WORLD_LORE.md) — worldbuilding and narrative constraints.
+9. [SHARED_MEMORY/AI_WORKFLOW.md](SHARED_MEMORY/AI_WORKFLOW.md) — collaboration rules.
+10. [SHARED_MEMORY/DECISION_REGISTER.md](SHARED_MEMORY/DECISION_REGISTER.md) — durable decision statuses.
+11. [TASKS/ROADMAP.md](TASKS/ROADMAP.md) — development stages.
 
 ## Technical and implementation docs
 
